@@ -653,9 +653,15 @@ export const GUIDES: Guide[] = [
   {
     slug: 'is-delhi-safe-for-tourists',
     topic: 'delhi',
-    metaTitle: 'Is Delhi Safe for Tourists? An Honest Answer from Local Guides',
+    /* The title used to be "An Honest Answer from Local Guides". At position
+       5.11 it earned 0.86% — while delhi-tourist-scams earned 5.52% at a
+       near-identical 4.63. The difference is what the title promises: a list
+       of specific things a two-line summary cannot hold, versus a verdict
+       Google's own overview already gives away. So the title now names the
+       four things the page actually separates out. */
+    metaTitle: 'Is Delhi Safe for Tourists? Crime, Night, Women and the Air',
     metaDescription:
-      'Violent crime against visitors in Delhi is rare — that is the short answer. The long one covers the city after dark, solo women, what you eat and drink, and the air quality nobody warns you about.',
+      'Crime, the city after dark, solo female travellers and the winter air nobody warns you about — what actually needs planning for, from guides who work here.',
     h1: 'Is Delhi Safe for Tourists?',
     cardTitle: 'Is Delhi Safe for Tourists?',
     cardSummary:
@@ -1821,8 +1827,8 @@ export const GUIDES: Guide[] = [
   {
     slug: "is-indian-street-food-safe",
     topic: "first-time",
-    metaTitle: "Is Indian Street Food Safe? An Honest Answer",
-    metaDescription: "What actually causes travellers' stomach trouble in India — it is rarely the street food itself — and how to eat well on the street without spending a day in your hotel room.",
+    metaTitle: "Is Indian Street Food Safe? What to Eat and What to Skip",
+    metaDescription: "What to eat, what to skip, and the thing that actually causes stomach trouble in India — it is rarely the food you were warned about.",
     h1: "Is Indian Street Food Safe?",
     cardTitle: "Is Indian Street Food Safe?",
     cardSummary: "What actually makes travellers ill in India, why it is rarely the cooked street food, and how to eat well without losing a day.",
@@ -4714,8 +4720,12 @@ export const GUIDES: Guide[] = [
   {
     slug: "jal-mahal-jaipur",
     topic: "jaipur",
-    metaTitle: "Jal Mahal: You Cannot Go Inside, and What to Do Instead",
-    metaDescription: "Jal Mahal is closed to the public — no boats, no tours, no exceptions. What it costs (nothing), where to photograph it from, and how long to actually stop.",
+    /* The old title — "You Cannot Go Inside, and What to Do Instead" — answered
+       the query in the search result itself, so 3,704 impressions at position
+       5.16 produced 20 clicks. The page still gives the same answer in its
+       first line; the title just stops spending it before anyone arrives. */
+    metaTitle: "Jal Mahal: Can You Go Inside? And the Best Spot to See It",
+    metaDescription: "Where to photograph Jal Mahal from, what it costs, how long the stop is worth — and the honest answer on whether anyone can take you across the lake.",
     h1: "Jal Mahal, Jaipur: Why You Cannot Go Inside",
     cardTitle: "Jal Mahal",
     cardSummary: "Free, five minutes, and closed to the public — a photo stop that people plan an afternoon around by mistake.",
