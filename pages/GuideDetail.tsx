@@ -58,6 +58,15 @@ const RichText: React.FC<{ text: string }> = ({ text }) => {
  * reader has had something useful first. It is hidden at `lg`, where the sticky
  * sidebar is already visible and a second copy would just read as an advert.
  */
+
+/* The same prefilled message is offered from three places on a guide page —
+   mid-article, at the end, and in the sidebar — so it is written once. */
+const WHATSAPP = '919217519989';
+const whatsappHref = (guideTitle: string) =>
+  `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(
+    `Hi — I read your guide "${guideTitle}" on your website. I'm planning a trip to India and would like some advice.`,
+  )}`;
+
 const InlineCTA: React.FC<{ link: GuideLink; guideTitle: string }> = ({ link, guideTitle }) => (
   <aside className="lg:hidden my-12 rounded-[2rem] border border-brand-primary/20 bg-brand-bg p-7">
     <p className="text-xs font-bold uppercase tracking-widest text-gray-500 mb-3">
@@ -78,7 +87,7 @@ const InlineCTA: React.FC<{ link: GuideLink; guideTitle: string }> = ({ link, gu
         See the tour <ArrowRight size={16} aria-hidden="true" />
       </Link>
       <a
-        href={`https://wa.me/919217519989?text=${encodeURIComponent(`Hi — I read your guide "${guideTitle}" on your website. I'm planning a trip to India and would like some advice.`)}`}
+        href={whatsappHref(guideTitle)}
         target="_blank"
         rel="noopener noreferrer"
         className="inline-flex items-center gap-2 bg-brand-success/10 text-brand-success px-5 py-3 rounded-2xl font-bold text-sm hover:bg-brand-success hover:text-white transition-all"
@@ -86,6 +95,62 @@ const InlineCTA: React.FC<{ link: GuideLink; guideTitle: string }> = ({ link, gu
         Ask on WhatsApp
       </a>
     </div>
+  </aside>
+);
+
+/**
+ * The end of the article is where a reader has actually finished deciding, and
+ * on a phone it was the one place with nothing to decide with.
+ *
+ * Below `lg` the grid stacks in DOM order, so a phone reader reached the
+ * article, then the FAQ, then "Read next" — a list of more guides — and only
+ * after all of that, the sidebar holding the tours. The one moment when
+ * somebody has read five thousand words and wants a next step was answered
+ * with another article to read. Over eight days, 270 visitors produced ten
+ * clicks to /plans.
+ *
+ * So the tours now come before "Read next" rather than after it, and the first
+ * thing offered is a question rather than a booking: someone who has just
+ * finished "Is Delhi Safe for Tourists?" is weighing up a country, not a
+ * checkout. It is hidden at `lg`, where the sticky sidebar has been in view
+ * the whole way down.
+ */
+const EndCTA: React.FC<{ links: GuideLink[]; guideTitle: string }> = ({ links, guideTitle }) => (
+  <aside className="lg:hidden bg-white rounded-[2rem] p-8 shadow-soft border border-brand-primary/20">
+    <p className="text-xs font-bold uppercase tracking-widest text-gray-500 mb-3">Still deciding?</p>
+    <p className="text-gray-700 leading-relaxed text-[15px]">
+      Ask us anything you are still unsure about — you do not need to book anything to get an
+      answer.
+    </p>
+    <a
+      href={whatsappHref(guideTitle)}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="mt-6 block w-full text-center bg-brand-success text-white py-4 rounded-2xl font-bold hover:bg-brand-success/90 transition-all"
+    >
+      Ask on WhatsApp
+    </a>
+
+    {links.length > 0 && (
+      <>
+        <p className="mt-10 mb-5 text-xs font-bold uppercase tracking-widest text-gray-500">
+          Tours that cover this
+        </p>
+        <ul className="space-y-5">
+          {links.map(r => (
+            <li key={r.to}>
+              <Link
+                to={r.to}
+                className="inline-flex items-center gap-2 font-bold text-brand-dark hover:text-brand-primary transition-colors mb-1"
+              >
+                {r.label} <ArrowRight size={14} aria-hidden="true" />
+              </Link>
+              <p className="text-sm text-gray-600 leading-relaxed">{r.note}</p>
+            </li>
+          ))}
+        </ul>
+      </>
+    )}
   </aside>
 );
 
@@ -291,6 +356,8 @@ const GuideDetail: React.FC = () => {
               </div>
             )}
 
+            <EndCTA links={guide.related} guideTitle={guide.cardTitle} />
+
             {guide.seeAlso && guide.seeAlso.length > 0 && (
               <div className="bg-white rounded-[2rem] p-8 md:p-10 shadow-soft border border-brand-dark/5">
                 <h2 className="text-xl font-bold playfair text-brand-dark mb-4">Read next</h2>
@@ -307,7 +374,11 @@ const GuideDetail: React.FC = () => {
             )}
           </article>
 
-          <aside className="lg:col-span-4">
+          {/* Hidden below `lg`, where it used to stack at the very bottom —
+              after "Read next" — and repeat, word for word, the tours EndCTA
+              has already offered a screen earlier. On `lg` it is the sticky
+              rail and stays in view the whole way down. */}
+          <aside className="hidden lg:block lg:col-span-4">
             <div className="sticky top-8 space-y-4">
               <div className="bg-white rounded-[2rem] p-8 shadow-lift border border-brand-dark/5">
                 <p className="text-xs uppercase font-bold text-gray-400 tracking-widest mb-4">
@@ -324,7 +395,7 @@ const GuideDetail: React.FC = () => {
                   ))}
                 </ul>
                 <a
-                  href={`https://wa.me/919217519989?text=${encodeURIComponent(`Hi — I read your guide "${guide.cardTitle}" on your website. I'm planning a trip to India and would like some advice.`)}`}
+                  href={whatsappHref(guide.cardTitle)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-8 block w-full text-center bg-brand-success/10 text-brand-success py-4 rounded-2xl font-bold hover:bg-brand-success hover:text-white transition-all"
