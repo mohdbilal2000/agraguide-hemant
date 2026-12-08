@@ -71,8 +71,15 @@ const About: React.FC = () => {
             <div className="h-80 rounded-[2rem] overflow-hidden shadow-lg">
               <OptimizedImage src="/rajasthan-palace-hotel.webp" alt="A heritage palace hotel in Rajasthan" />
             </div>
+            {/* This slot held /red-fort-delhi.webp captioned "Humayun Tomb
+                Delhi" — the wrong monument under the wrong name. It is also
+                the one place on the site headed "capturing the soul of India"
+                that showed no one actually travelling with us. */}
             <div className="h-80 rounded-[2rem] overflow-hidden shadow-lg md:translate-y-8">
-              <OptimizedImage src="/red-fort-delhi.webp" alt="Humayun Tomb Delhi" />
+              <OptimizedImage
+                src="/holi-group-delhi.webp"
+                alt="A tour group covered head to toe in colour at a Holi celebration in Delhi"
+              />
             </div>
             <div className="h-80 rounded-[2rem] overflow-hidden shadow-lg">
               <OptimizedImage src="/taj-mahal-reflection.webp" alt="Taj Mahal Detail" />
