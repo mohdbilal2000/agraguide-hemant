@@ -2601,7 +2601,7 @@ export const GUIDES: Guide[] = [
     h1: "Jama Masjid, Delhi: Timings, Dress Code and What to Know",
     cardTitle: "Jama Masjid",
     cardSummary: "Free to enter, closed to visitors at prayer times, and the one place in Old Delhi where the etiquette matters more than the ticket.",
-    image: "/red-fort-delhi.webp",
+    image: "/jama-masjid-delhi.webp",
     updated: "2026-09-29",
     intro: [
       "Jama Masjid is free to enter and open to visitors outside prayer times, roughly 7 AM to midday and again from about 1:30 PM until around half an hour before sunset. It is a working mosque rather than a monument, and the timings shift with the prayer calendar — Friday midday is the longest closure of the week.",
@@ -2749,7 +2749,7 @@ export const GUIDES: Guide[] = [
     h1: "Akshardham, Delhi: Timings, Tickets and the Cloakroom Queue",
     cardTitle: "Akshardham Temple",
     cardSummary: "Free to enter, closed Mondays, no phones or bags inside — and the security queue, not the temple, decides your afternoon.",
-    image: "/rajasthan-palace-hotel.webp",
+    image: "/akshardham-temple-delhi.webp",
     updated: "2026-09-29",
     intro: [
       "Akshardham is free to enter, closed every Monday, and open roughly 9:30 AM to 6:30 PM with last entry around 6 PM. Allow two to three hours, and more if you are doing the exhibitions, which are ticketed separately at around ₹250.",
@@ -4729,7 +4729,7 @@ export const GUIDES: Guide[] = [
     h1: "Jal Mahal, Jaipur: Why You Cannot Go Inside",
     cardTitle: "Jal Mahal",
     cardSummary: "Free, five minutes, and closed to the public — a photo stop that people plan an afternoon around by mistake.",
-    image: "/rajasthan-palace-hotel.webp",
+    image: "/jal-mahal-jaipur.webp",
     updated: "2026-09-29",
     intro: [
       "Jal Mahal is closed to the public. There is no ticket, no boat, no tour and no way in — not for a fee, not with a guide, not at any time of year. Anyone offering to take you across is selling something they cannot deliver.",
@@ -6000,7 +6000,7 @@ export const GUIDES: Guide[] = [
     cardTitle: 'Is Akshardham Worth Visiting?',
     cardSummary:
       'Free, enormous and more impressive than people expect — but it costs three hours, bans phones entirely, and is shut on Mondays.',
-    image: '/india-gate-lawns.webp',
+    image: '/akshardham-temple-delhi.webp',
     updated: '2026-11-05',
     intro: [
       'It depends almost entirely on how many days you have in Delhi. Akshardham is genuinely impressive — a vast, intricately carved stone temple complex finished in 2005, built without structural steel, and larger than photographs suggest. Entry to the temple itself is free.',
