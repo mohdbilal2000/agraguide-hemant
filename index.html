@@ -8,8 +8,15 @@
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <meta name="theme-color" content="#8B5E3C" />
     <link rel="canonical" href="https://indiventuretravellers.com/" />
-    <link rel="icon" href="/favicon.ico" sizes="any" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <!-- ?v=2 because the icon behind these names changed and browsers cache a
+         favicon far harder than a page: the old one survives a reload, a hard
+         reload and often a cache clear, so anyone who had visited the site
+         before would keep seeing it indefinitely. The query string is a new
+         URL, which is the one thing they will always re-fetch. `sizes="any"`
+         is dropped: it declares a scalable icon, and this is a .ico holding
+         six fixed sizes for the browser to choose between. -->
+    <link rel="icon" href="/favicon.ico?v=2" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
