@@ -201,6 +201,33 @@ const GuideDetail: React.FC = () => {
     }
   ];
 
+  /* A guide about a monument is a page about a place, and saying so lets a
+     search engine or an assistant classify it as one instead of inferring it
+     from prose. The Article stays — the page is written content — and now
+     names the attraction as its subject rather than describing nothing. */
+  if (guide.place) {
+    const placeId = `${guideUrl}#attraction`;
+    schema[0].about = { '@id': placeId };
+    schema.push({
+      '@context': 'https://schema.org',
+      '@type': 'TouristAttraction',
+      '@id': placeId,
+      name: guide.place.name,
+      ...(guide.place.alsoKnownAs?.length ? { alternateName: guide.place.alsoKnownAs } : {}),
+      description: guide.metaDescription,
+      url: guideUrl,
+      image: `${SITE_URL}${guide.image}`,
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: guide.place.city,
+        addressCountry: 'IN'
+      },
+      ...(guide.place.touristType ? { touristType: guide.place.touristType } : {}),
+      ...(guide.place.freeEntry ? { isAccessibleForFree: true } : {}),
+      dateModified: guide.updated
+    });
+  }
+
   if (guide.faqs && guide.faqs.length > 0) {
     schema.push({
       '@context': 'https://schema.org',

@@ -141,6 +141,23 @@ export interface Guide {
   image: string;
   /** ISO date, e.g. '2026-09-16'. Shown to readers and used in schema. */
   updated: string;
+  /**
+   * For a guide about one monument: the place the page is actually about.
+   * Without it the page describes itself to a search engine only as an
+   * Article — prose that happens to mention a fort — rather than as a page
+   * about the fort. `alsoKnownAs` carries the names people type but the page
+   * may never use: "lal qila" and its spellings draw over a thousand
+   * impressions a month on a page that did not contain the words.
+   */
+  place?: {
+    name: string;
+    alsoKnownAs?: string[];
+    city: string;
+    /** Free text: who the place suits, e.g. 'History, Architecture'. */
+    touristType?: string;
+    /** Only where entry to the place itself costs nothing. */
+    freeEntry?: boolean;
+  };
   /** Lead paragraph — answers the query in the first two sentences. */
   intro: string[];
   sections: GuideSection[];

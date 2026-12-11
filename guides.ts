@@ -2156,6 +2156,12 @@ export const GUIDES: Guide[] = [
     cardSummary: "Open seven days a week since February 2026, around ninety minutes inside — and what the British left of it after 1857.",
     image: "/red-fort-delhi.webp",
     updated: "2026-12-11",
+    place: {
+      name: 'Red Fort',
+      alsoKnownAs: ['Lal Qila', 'Lal Quila', 'Lal Kila'],
+      city: 'Delhi',
+      touristType: 'History, Architecture',
+    },
     intro: [
       "The Red Fort is open every day of the week, sunrise to 9:00 PM. The Monday closure it was known for ended in February 2026, and most travel sites have not caught up — if you have read otherwise, that is why. Allow an hour and a half to two hours. Foreign visitors pay around ₹600 and Indian citizens around ₹35.",
       "Shah Jahan built it between 1639 and 1648 as the palace of his new capital, Shahjahanabad, when he moved the Mughal court from Agra. It was the seat of Mughal power for two centuries, and what you walk through today is a fraction of what stood here — which is its own part of the story."
@@ -2256,6 +2262,22 @@ export const GUIDES: Guide[] = [
     ],
     faqs: [
       {
+        "question": "Is the Red Fort open on Fridays?",
+        "answer": "Yes. The Red Fort is open on Fridays and now on every other day of the week as well. The Friday closure people are thinking of belongs to the Taj Mahal in Agra, which shuts every Friday for prayers — the two get confused constantly, and they are different monuments in different cities."
+      },
+      {
+        "question": "Is the Red Fort the same as Agra Fort?",
+        "answer": "No, though both are large Mughal forts in red sandstone and both are UNESCO World Heritage Sites. The Red Fort is in Delhi, built by Shah Jahan in the 1630s and 40s. Agra Fort is 230 km away in Agra, older, and the place Shah Jahan was later imprisoned by his own son with a view of the Taj Mahal."
+      },
+      {
+        "question": "Which metro station is closest to the Red Fort?",
+        "answer": "Lal Qila on the Violet Line sits directly outside, and Chandni Chowk on the Yellow Line is the other option if you are combining the fort with the Old Delhi lanes. Both are a short walk, and the Metro is faster than a car through Chandni Chowk at almost any hour."
+      },
+      {
+        "question": "Can you see the Red Fort and Qutub Minar on the same day?",
+        "answer": "Yes, and plenty of itineraries do, but they sit at opposite ends of Delhi — roughly an hour apart in traffic. Do the Red Fort and Old Delhi in the morning while the lanes are workable, then Qutub Minar and Mehrauli in the afternoon, when the low light suits the ruins."
+      },
+      {
         "question": "What are the Red Fort opening times?",
         "answer": "Daily, sunrise to 9:00 PM. Allow an hour and a half to two hours inside. The fort used to close on Mondays and a great many sites still say so, but the Archaeological Survey of India ended that in February 2026."
       },
@@ -2317,6 +2339,12 @@ export const GUIDES: Guide[] = [
     cardSummary: "Open daily, about an hour inside, no climbing — and the oldest thing in Delhi standing in the courtyard beside it.",
     image: "/qutub-minar-delhi.webp",
     updated: "2026-12-11",
+    place: {
+      name: 'Qutub Minar',
+      alsoKnownAs: ['Qutab Minar', 'Qutb Minar'],
+      city: 'Delhi',
+      touristType: 'History, Architecture',
+    },
     intro: [
       "Qutub Minar is open every day from sunrise to sunset, needs about an hour, and costs around ₹600 for foreign visitors and ₹35 for Indian citizens. You cannot climb it — the interior has been closed to the public since 1981.",
       "It is also the oldest thing most visitors see in Delhi by a wide margin. Construction began in 1199, four and a half centuries before Shah Jahan laid a stone at the Red Fort. The part of the city people call Old Delhi is, in fact, the newest of Delhi's historic capitals; this is the first."
@@ -2404,6 +2432,22 @@ export const GUIDES: Guide[] = [
     ],
     faqs: [
       {
+        "question": "Is Qutub Minar open on Mondays?",
+        "answer": "Yes. Qutub Minar opens every day of the week, sunrise to sunset, with no weekly closing day. That matters in Delhi, where Akshardham, the Lotus Temple and the National Museum all close on Mondays, so it is one of the monuments a Monday gets built around."
+      },
+      {
+        "question": "Which metro station is closest to Qutub Minar?",
+        "answer": "Qutab Minar station on the Yellow Line is the nearest, and it is a short auto-rickshaw ride from there to the gate rather than a walk. Saket is the other Yellow Line option. Agree the auto fare before you get in, or use an app."
+      },
+      {
+        "question": "How long do you need at Qutub Minar?",
+        "answer": "An hour to an hour and a half covers the complex properly — the tower itself, the Iron Pillar, the Quwwat-ul-Islam mosque and the Alai Darwaza. Half an hour is enough only if you are photographing the tower and leaving."
+      },
+      {
+        "question": "Can you visit Qutub Minar and Humayun\'s Tomb on the same day?",
+        "answer": "Easily, and they pair well: both open every day including Mondays, both are Mughal-era in stone, and they are about forty minutes apart. Humayun\'s Tomb is better in the last hour of light, so do Qutub Minar first."
+      },
+      {
         "question": "What are the Qutub Minar timings?",
         "answer": "Sunrise to sunset, every day of the week including Monday. Allow an hour to an hour and a half. Because it does not close on Mondays, it is one of the monuments a Monday itinerary in Delhi gets built around, when Akshardham and the Lotus Temple are shut."
       },
@@ -2461,6 +2505,12 @@ export const GUIDES: Guide[] = [
     cardSummary: "Open daily, about ninety minutes, and the building the Taj Mahal was modelled on — commissioned by a widow, eighty years earlier.",
     image: "/humayuns-tomb-family.webp",
     updated: "2026-12-11",
+    place: {
+      name: 'Humayun\'s Tomb',
+      alsoKnownAs: ['Humayun Tomb'],
+      city: 'Delhi',
+      touristType: 'History, Architecture',
+    },
     intro: [
       "Humayun's Tomb is open every day from sunrise to sunset, needs about an hour and a half, and costs around ₹600 for foreign visitors and ₹35 for Indian citizens. It is roughly forty-five minutes from Delhi airport and twenty from Connaught Place.",
       "It is also the reason the Taj Mahal looks the way it does. Built between 1565 and 1572, it was the first garden-tomb in the subcontinent — a domed mausoleum set at the centre of a walled charbagh divided by watercourses. Eighty years later Shah Jahan built the same idea in white marble at Agra."
@@ -2611,6 +2661,13 @@ export const GUIDES: Guide[] = [
     cardSummary: "Free to enter, closed to visitors at prayer times, and the one place in Old Delhi where the etiquette matters more than the ticket.",
     image: "/jama-masjid-delhi.webp",
     updated: "2026-09-29",
+    place: {
+      name: 'Jama Masjid',
+      alsoKnownAs: ['Masjid-i Jahan-Numa'],
+      city: 'Delhi',
+      touristType: 'Mosques, Architecture',
+      freeEntry: true,
+    },
     intro: [
       "Jama Masjid is free to enter and open to visitors outside prayer times, roughly 7 AM to midday and again from about 1:30 PM until around half an hour before sunset. It is a working mosque rather than a monument, and the timings shift with the prayer calendar — Friday midday is the longest closure of the week.",
       "Shah Jahan built it between 1644 and 1656 as the congregational mosque of his new capital, and it remains the largest in India. The courtyard holds around twenty-five thousand people. Going at eight in the morning, when it is nearly empty, is a completely different building from going at noon."
@@ -2759,6 +2816,13 @@ export const GUIDES: Guide[] = [
     cardSummary: "Free to enter, closed Mondays, no phones or bags inside — and the security queue, not the temple, decides your afternoon.",
     image: "/akshardham-temple-delhi.webp",
     updated: "2026-12-11",
+    place: {
+      name: 'Swaminarayan Akshardham',
+      alsoKnownAs: ['Akshardham Temple', 'Akshardham Mandir'],
+      city: 'Delhi',
+      touristType: 'Temples, Architecture',
+      freeEntry: true,
+    },
     intro: [
       "Akshardham is free to enter, closed every Monday, and open roughly 9:30 AM to 6:30 PM with last entry around 6 PM. Allow two to three hours, and more if you are doing the exhibitions, which are ticketed separately at around ₹250.",
       "The thing to plan around is not the temple. Phones, cameras, bags and all electronics are prohibited inside and go into a free cloakroom before airport-style security. On a busy afternoon that process alone can take forty-five minutes, and it is the single most common reason a Delhi day runs late."
@@ -2851,6 +2915,22 @@ export const GUIDES: Guide[] = [
     ],
     faqs: [
       {
+        "question": "Is Akshardham the same as the Lotus Temple?",
+        "answer": "No. They are different buildings on opposite sides of the Yamuna. Akshardham is a vast carved Hindu temple complex opened in 2005; the Lotus Temple is a Bahá\'í house of worship shaped like a lotus flower, finished in 1986. Both are free to enter and both close on Mondays, which is probably why they get mixed up."
+      },
+      {
+        "question": "Which metro station is closest to Akshardham?",
+        "answer": "Akshardham on the Blue Line, a short walk from the complex. It is the easiest of Delhi\'s major sights to reach by Metro, which is worth knowing because the car park is some distance from the entrance and the security queue starts there."
+      },
+      {
+        "question": "What is the Sahaj Anand water show at Akshardham?",
+        "answer": "An evening show of water, light and music on the complex grounds, ticketed separately from the free temple entry. It is worth staying for if you are already there late and the weather is clear. Timings move with the season, so check at the gate when you arrive."
+      },
+      {
+        "question": "Is Akshardham suitable for children?",
+        "answer": "Yes, and the exhibitions and boat ride are aimed squarely at them. The difficulty is the phone and bag rule — everything goes into a cloakroom before security, so there is no camera, no tablet and nothing to distract a bored child with. Allow extra time for the queue both ways."
+      },
+      {
         "question": "What are the Akshardham temple timings?",
         "answer": "Roughly 9:30 AM to 6:30 PM with last entry around 6 PM, and closed every Monday. Allow two to three hours for the temple and grounds, more with the exhibitions. Budget extra for the security and cloakroom queues at either end, which on a busy afternoon can add the better part of an hour."
       },
@@ -2912,6 +2992,13 @@ export const GUIDES: Guide[] = [
     cardSummary: "Free, closed Mondays, and an hour-long weekend queue for a silent hall with nothing in it — which is either the point or a reason to photograph it from the garden.",
     image: "/lotus-temple-delhi.webp",
     updated: "2026-09-29",
+    place: {
+      name: 'Lotus Temple',
+      alsoKnownAs: ['Bahá\'í House of Worship'],
+      city: 'Delhi',
+      touristType: 'Temples, Architecture',
+      freeEntry: true,
+    },
     intro: [
       "The Lotus Temple is free, closed every Monday, and open roughly 9 AM to 5:30 PM in winter and later in summer. Allow forty-five minutes to an hour, most of which may be the queue.",
       "It is a Bahá'í House of Worship, and the honest thing to say before you plan around it is that the interior is a plain silent hall with no images, no altar and no ceremony. The building is extraordinary from outside. What is inside is quiet, and for some visitors that is the whole point and for others it is an hour they would rather have spent elsewhere."
@@ -3061,6 +3148,12 @@ export const GUIDES: Guide[] = [
     cardSummary: "Free, always open, best after dark — and shut off for most of January while Republic Day is rehearsed.",
     image: "/india-gate-delhi.webp",
     updated: "2026-09-29",
+    place: {
+      name: 'India Gate',
+      city: 'Delhi',
+      touristType: 'Monuments',
+      freeEntry: true,
+    },
     intro: [
       "India Gate is free, has no gate to queue at and is open at all hours. Allow twenty to thirty minutes. It is best after dark, when it is floodlit and half of Delhi comes out to sit on the lawns.",
       "It is a war memorial rather than a monument in the Mughal sense — designed by Edwin Lutyens and completed in 1931, commemorating around seventy thousand Indian soldiers who died in the First World War and the Third Anglo-Afghan War. The names of more than thirteen thousand of them are cut into the stone."
@@ -3202,6 +3295,12 @@ export const GUIDES: Guide[] = [
     cardSummary: "Six markets in one, best between ten and one, largely shut on Sundays — and the lane-by-lane map most visitors never get.",
     image: "/chandni-chowk-delhi.webp",
     updated: "2026-09-29",
+    place: {
+      name: 'Chandni Chowk',
+      city: 'Delhi',
+      touristType: 'Markets, Food',
+      freeEntry: true,
+    },
     intro: [
       "Chandni Chowk is free, has no opening hours as such, and is best between about ten in the morning and one in the afternoon, when the trade is at full pitch and the crowds have not yet made it impossible to stand still. Many shops close on Sundays, so that is the day to avoid.",
       "It is not one market. It is six or seven specialised ones packed into the lanes off a single avenue, each selling one thing — spices, silver, wedding trim, paper, books, electrical parts — in an arrangement that has barely changed since the seventeenth century. Knowing which lane is which is the difference between an hour of noise and one of the best mornings in India."
@@ -3362,6 +3461,11 @@ export const GUIDES: Guide[] = [
     cardSummary: "Gate times that move through the year, what a ticket really costs, the three-hour limit, and what gets taken off you at security.",
     image: "/taj-mahal-dawn.webp",
     updated: "2026-09-29",
+    place: {
+      name: 'Taj Mahal',
+      city: 'Agra',
+      touristType: 'History, Architecture',
+    },
     intro: [
       "The Taj Mahal opens thirty minutes before sunrise and closes thirty minutes before sunset, so there is no fixed opening time — roughly 6:35 AM in December and as early as 4:55 AM in June. It is closed every Friday. A foreign adult ticket is ₹1,300, SAARC and BIMSTEC passport holders pay ₹740, and Indian citizens ₹250.",
       "Your ticket is valid for three hours from entry, and most visitors want two. Shah Jahan began it in 1632 for Mumtaz Mahal, who had died the previous year giving birth to their fourteenth child, and it took around twenty years to finish."
@@ -3541,6 +3645,11 @@ export const GUIDES: Guide[] = [
     cardSummary: "Open daily including Friday, around ninety minutes, and only a quarter of it open — including the tower Shah Jahan died in.",
     image: "/taj-mahal-couple.webp",
     updated: "2026-09-29",
+    place: {
+      name: 'Agra Fort',
+      city: 'Agra',
+      touristType: 'History, Architecture',
+    },
     intro: [
       "Agra Fort is open every day from sunrise to sunset, including Friday when the Taj Mahal is closed. Allow an hour and a half to two hours. Foreign visitors pay around ₹600 and Indian citizens around ₹40.",
       "About a quarter of it is open to the public; the rest is still an Indian Army cantonment. What you can walk through is the palace core — and the octagonal tower where Aurangzeb imprisoned his father Shah Jahan for the last eight years of his life, with a view downriver to the building he had made for his wife."
@@ -3694,6 +3803,11 @@ export const GUIDES: Guide[] = [
     cardSummary: "A complete Mughal capital abandoned within fifteen years, two to three hours on foot, and the most persistent touts in Agra.",
     image: "/rajasthan-palace-hotel.webp",
     updated: "2026-09-29",
+    place: {
+      name: 'Fatehpur Sikri',
+      city: 'Agra',
+      touristType: 'History, Architecture',
+    },
     intro: [
       "Fatehpur Sikri is open every day from sunrise to sunset. Allow two to three hours, all of it on foot. The ticketed palace complex costs around ₹600 for foreign visitors and ₹50 for Indian citizens; the mosque and the shrine beside it are free.",
       "Akbar built it between 1571 and 1585 as his imperial capital, moved the court in, and abandoned it within about fifteen years — most likely because the water supply failed. What is left is the most complete Mughal city anywhere, and it is usually quiet enough to hear your own footsteps."
@@ -3851,6 +3965,12 @@ export const GUIDES: Guide[] = [
     cardSummary: "Cheaper, quieter and finer than its name suggests — the building where the Taj Mahal's inlay work was worked out first.",
     image: "/taj-mahal-reflection.webp",
     updated: "2026-09-29",
+    place: {
+      name: 'Itimad-ud-Daulah\'s Tomb',
+      alsoKnownAs: ['Baby Taj'],
+      city: 'Agra',
+      touristType: 'History, Architecture',
+    },
     intro: [
       "Itimad-ud-Daulah is open every day from sunrise to sunset, needs about forty-five minutes to an hour, and costs around ₹310 for foreign visitors and ₹30 for Indian citizens — a fraction of the Taj Mahal, for a building many visitors end up preferring.",
       "It was built between 1622 and 1628 by Nur Jahan for her father, and it is the first Mughal structure built entirely in white marble and the first to use inlaid semi-precious stone at scale. Everything the Taj Mahal is famous for was worked out here first, by a daughter for her father, a decade before Shah Jahan started."
@@ -3997,6 +4117,12 @@ export const GUIDES: Guide[] = [
     cardSummary: "Two to three hours, best before nine, and the elephant ride question answered honestly.",
     image: "/amber-fort-jaipur.webp",
     updated: "2026-09-29",
+    place: {
+      name: 'Amber Fort',
+      alsoKnownAs: ['Amer Fort'],
+      city: 'Jaipur',
+      touristType: 'History, Architecture',
+    },
     intro: [
       "Amber Fort is open daily from about 8 AM to 5:30 PM. Allow two to three hours. Foreign visitors pay around ₹500 and Indian citizens around ₹100. It sits eleven kilometres north of Jaipur, about half an hour by road.",
       "Get there for opening if you possibly can. By ten the coaches have arrived, and the Sheesh Mahal — the mirrored hall that is the reason most people come — becomes a queue rather than a room."
@@ -4152,6 +4278,11 @@ export const GUIDES: Guide[] = [
     cardSummary: "Ninety minutes, two ticket tiers that differ by a great deal of money, and the largest silver objects ever made.",
     image: "/city-palace-jaipur.webp",
     updated: "2026-09-29",
+    place: {
+      name: 'City Palace',
+      city: 'Jaipur',
+      touristType: 'History, Architecture',
+    },
     intro: [
       "The City Palace is open daily from about 9:30 AM to 5 PM, with an evening opening at some times of year. Allow an hour and a half to two hours. The standard composite ticket is around ₹700 for foreign visitors and ₹200 for Indian citizens.",
       "Part of it is still the residence of the Jaipur royal family, which is unusual — you are walking through the courtyards of a working home. The Chandra Mahal, where they live, is the seven-storey building you can see but mostly cannot enter without the much more expensive ticket."
@@ -4290,6 +4421,12 @@ export const GUIDES: Guide[] = [
     cardSummary: "953 windows, one facade, and an entrance nowhere near the side you came to photograph.",
     image: "/rajasthan-palace-hotel.webp",
     updated: "2026-09-29",
+    place: {
+      name: 'Hawa Mahal',
+      alsoKnownAs: ['Palace of the Winds'],
+      city: 'Jaipur',
+      touristType: 'Architecture',
+    },
     intro: [
       "Hawa Mahal is open daily from about 9 AM to 4:30 PM and costs around ₹200 for foreign visitors and ₹50 for Indian citizens. Thirty to forty-five minutes covers the inside.",
       "The thing to know before you arrive: the famous facade faces the main street, and the entrance is round the back. You cannot photograph the front from inside the building, and a great many visitors work this out only after paying."
@@ -4436,6 +4573,11 @@ export const GUIDES: Guide[] = [
     cardSummary: "Nineteen instruments, a sundial accurate to two seconds, and the one site in Jaipur that is wasted without a guide.",
     image: "/jaipur-miniature-art.webp",
     updated: "2026-09-29",
+    place: {
+      name: 'Jantar Mantar',
+      city: 'Jaipur',
+      touristType: 'History, Science',
+    },
     intro: [
       "Jantar Mantar is open daily from about 9 AM to 4:30 PM and costs around ₹200 for foreign visitors and ₹50 for Indian citizens. Forty-five minutes to an hour is right.",
       "It is an observatory of nineteen masonry instruments built by Sawai Jai Singh II between 1728 and 1734, and it is the one place in Jaipur where going without a guide or an audio guide genuinely wastes the ticket. Unexplained, it is a yard of large abstract shapes. Explained, it is the most interesting hour in the city."
@@ -4590,6 +4732,11 @@ export const GUIDES: Guide[] = [
     cardSummary: "An hour, the best view over Jaipur there is, and nine identical apartments built so that no queen outranked another.",
     image: "/rajasthan-palace-hotel.webp",
     updated: "2026-09-29",
+    place: {
+      name: 'Nahargarh Fort',
+      city: 'Jaipur',
+      touristType: 'History, Views',
+    },
     intro: [
       "Nahargarh is open daily from about 10 AM to 5:30 PM, with a later evening opening for the restaurant and the view. Entry is around ₹200 for foreign visitors and ₹50 for Indian citizens. An hour to an hour and a half is enough.",
       "It is the sunset. The fort sits on the Aravalli ridge above Jaipur and the whole pink city lies below it, and there is nowhere better in Rajasthan to watch the light go. Everything else here is a bonus, though the bonus is genuinely good."
@@ -4739,6 +4886,13 @@ export const GUIDES: Guide[] = [
     cardSummary: "Free, five minutes, and closed to the public — a photo stop that people plan an afternoon around by mistake.",
     image: "/jal-mahal-jaipur.webp",
     updated: "2026-09-29",
+    place: {
+      name: 'Jal Mahal',
+      alsoKnownAs: ['Water Palace'],
+      city: 'Jaipur',
+      touristType: 'Architecture, Views',
+      freeEntry: true,
+    },
     intro: [
       "Jal Mahal is closed to the public. There is no ticket, no boat, no tour and no way in — not for a fee, not with a guide, not at any time of year. Anyone offering to take you across is selling something they cannot deliver.",
       "What it is, is a free photo stop from the promenade on the lake shore, five minutes on the road between Jaipur and Amber Fort. Knowing that in advance saves people from planning an afternoon around a building they cannot enter."
