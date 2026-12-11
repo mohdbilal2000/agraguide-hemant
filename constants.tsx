@@ -1933,8 +1933,13 @@ export const BLOG_POSTS: BlogPost[] = [
  * Verified against the public listing November 2026: 4.9 from 19 reviews.
  * Listing: https://g.page/r/CS9HSF8iHKJeEBM
  */
-export const GOOGLE_RATING = '4.9';
-export const GOOGLE_REVIEW_COUNT = 19;
+/* 5.0 across 24 reviews, read from Google's Business Profile API on 11 Dec
+   2026. The page had 4.9 and 19, which was true when it was written. These
+   appear in four places a visitor sees, so a stale count is a small lie
+   repeated four times — worth re-reading from the profile, not from memory,
+   whenever it changes. */
+export const GOOGLE_RATING = '5.0';
+export const GOOGLE_REVIEW_COUNT = 24;
 export const GOOGLE_LISTING_URL = 'https://g.page/r/CS9HSF8iHKJeEBM';
 
 /**
