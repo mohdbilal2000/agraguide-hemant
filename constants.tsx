@@ -1595,7 +1595,7 @@ export const TOURS: Tour[] = [
       },
       {
         "time": "11:30 AM",
-        "activity": "Red Fort, guided (Jama Masjid extended if closed Mondays)"
+        "activity": "Red Fort, guided"
       },
       {
         "time": "01:00 PM",
@@ -1636,7 +1636,7 @@ export const TOURS: Tour[] = [
     goodToKnow: [
       {
         "title": "Monday closes four of Delhi's big sights at once",
-        "text": "Red Fort, Akshardham, the Lotus Temple and the National Museum are all shut on Mondays. Qutub Minar, Humayun's Tomb, Jama Masjid and India Gate stay open, so a Monday still works — we just build the day around what is open rather than discovering it at the gate."
+        "text": "Akshardham, the Lotus Temple and the National Museum are shut on Mondays. The Red Fort closed with them until February 2026, when the Archaeological Survey ended its weekly closure, so a Monday now costs you less than it used to — we just build the day around what is open rather than discovering it at the gate."
       },
       {
         "title": "No shopping stops, ever",
@@ -1670,7 +1670,7 @@ export const TOURS: Tour[] = [
       },
       {
         "question": "Can we do this tour on a Monday?",
-        "answer": "Yes, with one change. Red Fort is closed on Mondays, as are Akshardham, the Lotus Temple and the National Museum. Qutub Minar, Humayun's Tomb, Jama Masjid and India Gate all stay open, so we extend the Old Delhi morning and add Mehrauli Archaeological Park in the afternoon. It is a quieter day, and arguably a better one."
+        "answer": "Yes. Akshardham, the Lotus Temple and the National Museum are closed on Mondays, but the Red Fort is not — the Archaeological Survey ended its Monday closure in February 2026, and most travel sites still say otherwise. We extend the Old Delhi morning and add Mehrauli Archaeological Park in the afternoon. It is a quieter day, and arguably a better one."
       }
     ]
   },
@@ -1740,7 +1740,7 @@ export const TOURS: Tour[] = [
       },
       {
         "title": "Monday closes four of Delhi's big sights at once",
-        "text": "Red Fort, Akshardham, the Lotus Temple and the National Museum are all shut on Mondays. Qutub Minar, Humayun's Tomb, Jama Masjid and India Gate stay open, so a Monday still works — we just build the day around what is open rather than discovering it at the gate."
+        "text": "Akshardham, the Lotus Temple and the National Museum are shut on Mondays. The Red Fort closed with them until February 2026, when the Archaeological Survey ended its weekly closure, so a Monday now costs you less than it used to — we just build the day around what is open rather than discovering it at the gate."
       },
       {
         "title": "It works as an arrival or departure day",

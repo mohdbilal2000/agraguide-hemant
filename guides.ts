@@ -950,7 +950,7 @@ export const GUIDES: Guide[] = [
     cardSummary:
       'Hour-by-hour plans for one, two and three days, built around Delhi\'s real travel times — and the closure days that catch most visitors out.',
     image: '/bangla-sahib-gurudwara.webp',
-    updated: '2026-09-23',
+    updated: '2026-12-11',
     intro: [
       'One day in Delhi works if you give the morning to Old Delhi and the afternoon to New Delhi, and accept that you are seeing two neighbourhoods rather than a city. Two days lets each half breathe. Three days adds the things people wish they had time for — Mehrauli, a morning without a schedule, or a day trip to Agra.',
       'The constraint in Delhi is almost never the monuments. It is the distance between them. Two sites that look close on a map can be an hour apart at the wrong time of day, and every plan below is built around that rather than around a wish list.'
@@ -985,7 +985,7 @@ export const GUIDES: Guide[] = [
           caption: 'Weekly closures at Delhi\'s main sights',
           headers: ['Sight', 'Closed', 'Notes'],
           rows: [
-            ['Red Fort', 'Mondays', 'Allow 1.5–2 hours; the son et lumière show runs some evenings'],
+            ['Red Fort', 'Open daily', 'Mondays too, since February 2026; closed mid-July to 15 August'],
             ['Akshardham', 'Mondays', 'No phones, cameras or bags inside — cloakroom queues are the real wait'],
             ['Lotus Temple', 'Mondays', 'Free entry; queues are long on weekends'],
             ['National Museum', 'Mondays', 'Closed on public holidays too'],
@@ -997,7 +997,7 @@ export const GUIDES: Guide[] = [
         },
         callout: {
           title: 'If your only full day in Delhi is a Monday',
-          text: 'Build the day around the sights that stay open — Jama Masjid and Chandni Chowk in the morning, then Humayun\'s Tomb, Qutub Minar and Mehrauli Archaeological Park in the afternoon. It is a genuinely good day, and arguably a quieter one. What you cannot do is plan a Monday around Red Fort and Akshardham and improvise when you arrive.'
+          text: 'Build the day around the sights that stay open — Jama Masjid and Chandni Chowk in the morning, then Humayun\'s Tomb, Qutub Minar and Mehrauli Archaeological Park in the afternoon. It is a genuinely good day, and arguably a quieter one. What you cannot do is plan a Monday around Akshardham and improvise when you arrive.'
         }
       },
       {
@@ -1115,7 +1115,7 @@ export const GUIDES: Guide[] = [
       {
         question: 'What is closed on Mondays in Delhi?',
         answer:
-          'Red Fort, Akshardham, the Lotus Temple and the National Museum are all closed on Mondays, which is why a Monday catches out so many visitors at once. Qutub Minar, Humayun\'s Tomb, Jama Masjid and India Gate stay open, so a Monday itinerary built around those works well. Jama Masjid closes to visitors during midday prayers on any day, and for longest on Fridays.'
+          'Akshardham, the Lotus Temple and the National Museum are closed on Mondays. The Red Fort closed with them until February 2026, when the Archaeological Survey ended its weekly closure, so a Monday is less costly than it used to be: the Red Fort, Qutub Minar, Humayun\'s Tomb, Jama Masjid and India Gate are all open. Jama Masjid closes to visitors during midday prayers on any day, and for longest on Fridays.'
       },
       {
         question: 'Should I visit Old Delhi or New Delhi first?',
@@ -2149,15 +2149,15 @@ export const GUIDES: Guide[] = [
   {
     slug: "red-fort-delhi",
     topic: "delhi-monuments",
-    metaTitle: "Red Fort Delhi: Timings, Tickets, Closure Day and What to See",
-    metaDescription: "Red Fort opening hours, the Monday closure that catches visitors out, current ticket prices, how long to allow, and what survives inside after 1857.",
+    metaTitle: "Red Fort Delhi 2026: Timings, Tickets and What to See",
+    metaDescription: "Open seven days a week since February 2026 — the Monday closure has ended. Opening hours, ticket prices, how long to allow, and what survives inside after 1857.",
     h1: "Red Fort, Delhi: Timings, Tickets and What to See",
     cardTitle: "Red Fort",
-    cardSummary: "Open 9:30 to 4:30, closed Mondays, around ninety minutes inside — and what the British left of it after 1857.",
+    cardSummary: "Open seven days a week since February 2026, around ninety minutes inside — and what the British left of it after 1857.",
     image: "/red-fort-delhi.webp",
-    updated: "2026-09-29",
+    updated: "2026-12-11",
     intro: [
-      "The Red Fort is open 9:30 AM to 4:30 PM and closed every Monday, which is the single thing most visitors get wrong. Allow an hour and a half to two hours. Foreign visitors pay around ₹600 and Indian citizens around ₹35.",
+      "The Red Fort is open every day of the week, sunrise to 9:00 PM. The Monday closure it was known for ended in February 2026, and most travel sites have not caught up — if you have read otherwise, that is why. Allow an hour and a half to two hours. Foreign visitors pay around ₹600 and Indian citizens around ₹35.",
       "Shah Jahan built it between 1639 and 1648 as the palace of his new capital, Shahjahanabad, when he moved the Mughal court from Agra. It was the seat of Mughal power for two centuries, and what you walk through today is a fraction of what stood here — which is its own part of the story."
     ],
     sections: [
@@ -2173,11 +2173,15 @@ export const GUIDES: Guide[] = [
           "rows": [
             [
               "Open",
-              "9:30 AM – 4:30 PM"
+              "Daily, sunrise to 9:00 PM"
             ],
             [
               "Closed",
-              "Every Monday"
+              "No weekly closing day since February 2026"
+            ],
+            [
+              "Annual closure",
+              "Mid-July to 15 August, for Independence Day preparations"
             ],
             [
               "Entry, foreign visitor",
@@ -2202,7 +2206,7 @@ export const GUIDES: Guide[] = [
           ]
         },
         "body": [
-          "The Monday closure catches out more visitors than anything else about the fort, partly because Akshardham, the Lotus Temple and the National Museum all close the same day. An unlucky Monday can empty a whole Delhi itinerary at once.",
+          "The fort closed on Mondays for years, and that is still what most guidebooks and travel sites say. An order from the Archaeological Survey of India dated 13 February 2026 ended it, and the fort has opened on Mondays since the 16th of that month. Akshardham, the Lotus Temple and the National Museum do still close on Mondays, so a Monday in Delhi is now built around the Red Fort rather than in spite of it.",
           "Buy online if you are visiting on a weekend or a public holiday. The counter queue at Lahori Gate on a Sunday is regularly the longest part of the visit, and it is entirely avoidable."
         ],
         "callout": {
@@ -2253,11 +2257,15 @@ export const GUIDES: Guide[] = [
     faqs: [
       {
         "question": "What are the Red Fort opening times?",
-        "answer": "9:30 AM to 4:30 PM, and closed every Monday. Allow an hour and a half to two hours inside. The Monday closure is worth planning around, because Akshardham, the Lotus Temple and the National Museum all close the same day — an unlucky Monday can take out most of a Delhi itinerary at once."
+        "answer": "Daily, sunrise to 9:00 PM. Allow an hour and a half to two hours inside. The fort used to close on Mondays and a great many sites still say so, but the Archaeological Survey of India ended that in February 2026."
       },
       {
         "question": "Is the Red Fort closed on Mondays?",
-        "answer": "Yes, every Monday, with no exceptions. If your only Delhi day is a Monday, build it around Jama Masjid and the Chandni Chowk lanes in the morning and Humayun's Tomb, Qutub Minar and Mehrauli in the afternoon — all of which stay open. It is a genuinely good day, and a quieter one."
+        "answer": "No, not since February 2026. The Archaeological Survey of India ended the weekly Monday closure by an order dated 13 February, effective from the 16th of that month. Akshardham, the Lotus Temple and the National Museum do still close on Mondays, so the Red Fort is now one of the things that rescues a Monday in Delhi rather than one of the casualties."
+      },
+      {
+        "question": "Is the Red Fort open in July and August?",
+        "answer": "Not for all of it. The fort closes for several weeks before Independence Day — in 2026 from 15 July to 15 August — while the ramparts are prepared and secured for the Prime Minister's address. The Archaeological Survey issues a fresh order most years, so check the dates for the year you are travelling."
       },
       {
         "question": "How much is the Red Fort entry ticket?",
@@ -2302,13 +2310,13 @@ export const GUIDES: Guide[] = [
   {
     slug: "qutub-minar-delhi",
     topic: "delhi-monuments",
-    metaTitle: "Qutub Minar: Timings, Tickets, and the Pillar That Will Not Rust",
+    metaTitle: "Qutub Minar 2026: Timings, Tickets and the Iron Pillar",
     metaDescription: "Qutub Minar opening hours, ticket prices, whether you can climb it, how long to allow — and the fourth-century iron pillar standing in the courtyard beside it.",
     h1: "Qutub Minar: Timings, Tickets and What to See",
     cardTitle: "Qutub Minar",
     cardSummary: "Open daily, about an hour inside, no climbing — and the oldest thing in Delhi standing in the courtyard beside it.",
     image: "/qutub-minar-delhi.webp",
-    updated: "2026-09-29",
+    updated: "2026-12-11",
     intro: [
       "Qutub Minar is open every day from sunrise to sunset, needs about an hour, and costs around ₹600 for foreign visitors and ₹35 for Indian citizens. You cannot climb it — the interior has been closed to the public since 1981.",
       "It is also the oldest thing most visitors see in Delhi by a wide margin. Construction began in 1199, four and a half centuries before Shah Jahan laid a stone at the Red Fort. The part of the city people call Old Delhi is, in fact, the newest of Delhi's historic capitals; this is the first."
@@ -2355,7 +2363,7 @@ export const GUIDES: Guide[] = [
           ]
         },
         "body": [
-          "Because it stays open on Mondays, Qutub Minar is one of the sights a Monday itinerary is built around when Red Fort, Akshardham and the Lotus Temple are all shut.",
+          "Because it stays open on Mondays, Qutub Minar is one of the sights a Monday itinerary is built around when Akshardham and the Lotus Temple are shut.",
           "Late afternoon is the best time to come. The complex is red sandstone and it takes low light far better than midday sun, which flattens it completely."
         ],
         "callout": {
@@ -2397,7 +2405,7 @@ export const GUIDES: Guide[] = [
     faqs: [
       {
         "question": "What are the Qutub Minar timings?",
-        "answer": "Sunrise to sunset, every day of the week including Monday. Allow an hour to an hour and a half. Because it does not close on Mondays, it is one of the monuments a Monday itinerary in Delhi gets built around, when the Red Fort, Akshardham and the Lotus Temple are all shut."
+        "answer": "Sunrise to sunset, every day of the week including Monday. Allow an hour to an hour and a half. Because it does not close on Mondays, it is one of the monuments a Monday itinerary in Delhi gets built around, when Akshardham and the Lotus Temple are shut."
       },
       {
         "question": "Can you climb the Qutub Minar?",
@@ -2452,7 +2460,7 @@ export const GUIDES: Guide[] = [
     cardTitle: "Humayun's Tomb",
     cardSummary: "Open daily, about ninety minutes, and the building the Taj Mahal was modelled on — commissioned by a widow, eighty years earlier.",
     image: "/humayuns-tomb-family.webp",
-    updated: "2026-09-29",
+    updated: "2026-12-11",
     intro: [
       "Humayun's Tomb is open every day from sunrise to sunset, needs about an hour and a half, and costs around ₹600 for foreign visitors and ₹35 for Indian citizens. It is roughly forty-five minutes from Delhi airport and twenty from Connaught Place.",
       "It is also the reason the Taj Mahal looks the way it does. Built between 1565 and 1572, it was the first garden-tomb in the subcontinent — a domed mausoleum set at the centre of a walled charbagh divided by watercourses. Eighty years later Shah Jahan built the same idea in white marble at Agra."
@@ -2499,7 +2507,7 @@ export const GUIDES: Guide[] = [
           ]
         },
         "body": [
-          "Like Qutub Minar, it stays open on Mondays, which makes it one of the anchors of a Monday Delhi itinerary when the Red Fort and Akshardham are shut.",
+          "Like Qutub Minar, it stays open on Mondays, which makes it one of the anchors of a Monday Delhi itinerary when Akshardham and the Lotus Temple are shut.",
           "Come late in the afternoon if you can. The red sandstone and white marble go warm in low light and flat under midday sun, and the garden is at its best when the shadows are long."
         ],
         "callout": {
@@ -2547,7 +2555,7 @@ export const GUIDES: Guide[] = [
     faqs: [
       {
         "question": "What are Humayun's Tomb timings?",
-        "answer": "Sunrise to sunset, every day of the week including Monday. Allow an hour to an hour and a half. It is one of the monuments worth building a Monday around, since the Red Fort, Akshardham, the Lotus Temple and the National Museum all close that day and this does not."
+        "answer": "Sunrise to sunset, every day of the week including Monday. Allow an hour to an hour and a half. It is one of the monuments worth building a Monday around, since Akshardham, the Lotus Temple and the National Museum all close that day and this does not."
       },
       {
         "question": "Is Humayun's Tomb the same as the Taj Mahal?",
@@ -2744,13 +2752,13 @@ export const GUIDES: Guide[] = [
   {
     slug: "akshardham-temple-delhi",
     topic: "delhi-monuments",
-    metaTitle: "Akshardham Delhi: Timings, Closure Day and the Phone Rule",
+    metaTitle: "Akshardham Delhi 2026: Timings, Closures and the Phone Rule",
     metaDescription: "Akshardham opening hours, the Monday closure, what entry costs, and the no-phones-no-bags rule that decides how long you actually spend there.",
     h1: "Akshardham, Delhi: Timings, Tickets and the Cloakroom Queue",
     cardTitle: "Akshardham Temple",
     cardSummary: "Free to enter, closed Mondays, no phones or bags inside — and the security queue, not the temple, decides your afternoon.",
     image: "/akshardham-temple-delhi.webp",
-    updated: "2026-09-29",
+    updated: "2026-12-11",
     intro: [
       "Akshardham is free to enter, closed every Monday, and open roughly 9:30 AM to 6:30 PM with last entry around 6 PM. Allow two to three hours, and more if you are doing the exhibitions, which are ticketed separately at around ₹250.",
       "The thing to plan around is not the temple. Phones, cameras, bags and all electronics are prohibited inside and go into a free cloakroom before airport-style security. On a busy afternoon that process alone can take forty-five minutes, and it is the single most common reason a Delhi day runs late."
@@ -2805,7 +2813,7 @@ export const GUIDES: Guide[] = [
           ]
         },
         "body": [
-          "Monday closes it, along with the Red Fort, the Lotus Temple and the National Museum. If your Delhi day is a Monday, this is one of four major sights off the table at once.",
+          "Monday closes it, along with the Lotus Temple and the National Museum. The Red Fort used to close with them and no longer does, so a Monday in Delhi is less damaging than it was.",
           "There is no photography anywhere inside the complex, and that is enforced rather than nominal. Shoulders and knees covered for everyone; wraps are available at the entrance if needed."
         ],
         "callout": {
@@ -2856,7 +2864,7 @@ export const GUIDES: Guide[] = [
       },
       {
         "question": "Is Akshardham closed on Mondays?",
-        "answer": "Yes, every Monday. So are the Red Fort, the Lotus Temple and the National Museum, which is why a Monday can take out most of a Delhi itinerary at once. Qutub Minar, Humayun's Tomb, Jama Masjid and India Gate all stay open and make a good Monday day."
+        "answer": "Yes, every Monday. So are the Lotus Temple and the National Museum. The Red Fort closed on Mondays too until February 2026 and now does not, so a Monday in Delhi still works: the Red Fort, Qutub Minar, Humayun's Tomb, Jama Masjid and India Gate are all open."
       },
       {
         "question": "How long does a visit to Akshardham take?",
