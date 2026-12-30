@@ -249,7 +249,7 @@ export const GUIDES: Guide[] = [
     ],
     sections: [
       {
-        heading: 'The options at a glance',
+        heading: 'How to get from Delhi to Agra: the options at a glance',
         id: 'at-a-glance',
         table: {
           caption: 'Delhi to Agra — journey comparison',
@@ -351,7 +351,8 @@ export const GUIDES: Guide[] = [
           'Vande Bharat is the train people ask about most after the Gatimaan, and the answer has a catch worth knowing. Several Vande Bharat services do stop at Agra Cantt, they are fully air-conditioned with chair car and executive chair car, and the run from Delhi takes roughly one hour forty-five to two hours — close to the Gatimaan.',
           'The difference is that Agra is an intermediate stop on those services rather than the destination. They are running on to Khajuraho or Bhopal, which means fewer seats released for the Delhi-Agra leg and a return timing set by a route that has nothing to do with your day. The Gatimaan is the only train built for this corridor specifically, with an evening return that exists to get day visitors home.',
           'Shatabdi services also run the route, along with slower expresses. Journey times across all of them range from about two hours to four. They are cheaper and more frequent than the Gatimaan, and less predictable on punctuality.',
-          'So: if you want a train day trip with a return that works, the Gatimaan is still the answer. If the Gatimaan is sold out for your date, a Vande Bharat or Shatabdi outbound with a car back is a perfectly good fallback, and we will price it that way rather than telling you the day is impossible.'
+          'So: if you want a train day trip with a return that works, the Gatimaan is still the answer. If the Gatimaan is sold out for your date, a Vande Bharat or Shatabdi outbound with a car back is a perfectly good fallback, and we will price it that way rather than telling you the day is impossible.',
+          'If you would rather not assemble the day yourself, our [same-day Taj Mahal tour by train](/plans/same-day-taj-train) is built around whichever service actually runs on your date — Gatimaan, Vande Bharat or Shatabdi — with the guide, the car in Agra and the monument tickets already arranged at the other end.'
         ]
       },
       {
@@ -370,6 +371,13 @@ export const GUIDES: Guide[] = [
           'Buses run frequently to Agra from Delhi’s ISBT terminals — Sarai Kale Khan is the usual one for this route — and from private operators across the city. Journey time is four to six hours depending on traffic, the number of stops and whether the service takes the expressway or the old highway.',
           'It is comfortably the cheapest way to reach Agra, with fares typically running from a couple of hundred rupees on a state service to several hundred on a private air-conditioned coach. If the journey itself is not part of what you are paying for and you have the time, it is a perfectly reasonable choice.',
           'What it is not is a sensible base for a same-day return trip. Four to six hours each way leaves you under four hours in Agra on a twelve-hour day, with no control over departure and no margin if the traffic is bad. For a day trip, the train or a car are the realistic options.'
+        ]
+      },
+      {
+        heading: 'Train vs bus: travel time and cost compared',
+        id: 'train-vs-bus',
+        body: [
+          'The bus is cheaper and the train is faster, but the gap on time is wider than the gap on price. A train covers the route in one hour forty to four hours depending on the service; the bus takes four to six whatever you pay. On a day trip that difference is not an inconvenience, it is the difference between the day working and not working.'
         ],
         table: {
           caption: 'Train vs bus, Delhi to Agra',
