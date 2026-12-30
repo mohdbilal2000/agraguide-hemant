@@ -6596,5 +6596,234 @@ export const GUIDES: Guide[] = [
       { label: 'Do you need a guide at the Taj Mahal?', to: '/guides/do-you-need-a-guide-taj-mahal' },
       { label: 'Is Jaipur safe for tourists?', to: '/guides/is-jaipur-safe-for-tourists' }
     ]
+  },
+
+  // ───────────────────────────────────────────────────────────────────────
+  {
+    slug: 'private-tour-india-cost',
+    topic: 'first-time',
+    metaTitle: 'What Does a Private Tour in India Cost? Real Numbers',
+    metaDescription:
+      'Most operators will not print a price. Here are ours, what monument entry fees add on top, and why the same itinerary gets quoted at three different numbers.',
+    h1: 'What a Private Tour in India Actually Costs',
+    cardTitle: 'What a Private Tour Costs',
+    cardSummary:
+      'Real prices, the government entry fees nobody includes, and why two quotes for the identical itinerary can differ three times over.',
+    image: '/rajasthan-palace-hotel.webp',
+    updated: '2026-12-30',
+    intro: [
+      'Almost no Indian tour operator publishes a price. You send an enquiry, you wait, a number comes back, and you have nothing to compare it against. That is not an accident — it is easier to quote high to someone who cannot check.',
+      'So here are our prices in full, what the government adds on top in entry fees, and how to read anybody else\'s quote. The figures below are what we charge; the entry fees are what the Archaeological Survey of India and the state governments charge, and no operator controls those.'
+    ],
+    sections: [
+      {
+        heading: 'What we charge',
+        id: 'our-prices',
+        body: [
+          'Every figure below is a starting price per person in US dollars. Monument entry fees are extra except where stated. What moves the final number is group size and season, and you get an exact quote before you pay anything.'
+        ],
+        table: {
+          caption: 'Indiventure Travellers — starting prices per person',
+          headers: ['What you book', 'Length', 'From'],
+          rows: [
+            ['Licensed guide only, you arrange transport', 'A day', '$25'],
+            ['Guide and private car', 'A day', '$65'],
+            ['Guide, car and meals', 'A day', '$85'],
+            ['All-inclusive — guide, car, meals and monument entry fees', 'A day', '$120'],
+            ['Delhi half day', '5 hours', '$35'],
+            ['Delhi full day, Old Delhi and the Mughal south', '9 hours', '$49'],
+            ['Delhi airport layover tour', '6–8 hours', '$45'],
+            ['Same-day Taj Mahal by car', '12 hours', '$45'],
+            ['Same-day Taj Mahal by train', '13 hours', '$65'],
+            ['Same-day Jaipur', '14 hours', '$55'],
+            ['Agra and Fatehpur Sikri', '2 days', '$95'],
+            ['Taj Mahal at sunset and sunrise', '2 days', '$105'],
+            ['Golden Triangle', '3 days', '$210'],
+            ['Golden Triangle', '4 days', '$275'],
+            ['Golden Triangle with Fatehpur Sikri', '5 days', '$340'],
+            ['Golden Triangle with a Ranthambore safari', '5 days', '$395'],
+            ['Golden Triangle with Udaipur', '6 days', '$450'],
+            ['Royal Rajasthan', '7 days', '$520'],
+            ['Royal Rajasthan with Jaisalmer and the Thar Desert', '8 days', '$595'],
+            ['Grand Rajasthan', '12 days', '$880']
+          ]
+        },
+        callout: {
+          title: 'The all-inclusive rate is the one that shows you the fees',
+          text: 'Guide, car and meals is $85. The same day with monument entry fees folded in is $120. It is the only line here with the entry fees inside it, which is worth knowing because three Delhi monuments — the Red Fort, Qutub Minar and Humayun\'s Tomb — come to ₹1,800 a head for a foreign visitor before anyone has driven you anywhere. That is the line most quotes leave out.'
+        }
+      },
+      {
+        heading: 'Why the same itinerary gets quoted at three different prices',
+        id: 'why-quotes-differ',
+        body: [
+          'Two operators can send you a quote for the identical three days and the numbers can differ by three times. Almost always it is one of five things, and only one of them is greed.'
+        ],
+        list: [
+          'Hotel category. On any multi-day trip this is the biggest single line, and it moves more than everything else combined. A heritage hotel and a five-star are not the same holiday and should not be the same price',
+          'Group size. The car and the guide cost the same whether one person or four are in the car, so the per-person price falls as the group grows',
+          'Whether monument entry fees are inside the price. On the Golden Triangle this is a few thousand rupees a head',
+          'Whether tolls, monument parking and the driver\'s allowance are inside the price. Small individually, real across a twelve-hour day',
+          'Whether the tour is genuinely private or you are joining a group. A seat on a coach is not a private car, however the listing is worded'
+        ],
+        callout: {
+          title: 'Compare like for like or do not compare',
+          text: 'A cheaper quote with a three-star hotel, entry fees excluded and tolls payable on the day can easily cost more by the end than a dearer quote with all of it inside. Before you put two numbers next to each other, make them answer the same questions.'
+        }
+      },
+      {
+        heading: 'Why there is a "from" price at all',
+        id: 'group-size',
+        body: [
+          'A guide is paid for the day. A car and driver are hired for the day. Neither cost changes when a second or fourth person gets in, which means the whole cost divides across however many of you there are.',
+          'So a solo traveller carries the entire day alone and will be quoted well above the starting price. Two people halve it. Four people are close to the figure in the table. This is why every honest operator quotes a range and every listing says "from" — not because the price is being hidden, but because it genuinely depends on how many of you there are.',
+          'The exception is monument entry fees. Those are per head and do not fall with group size at all, which makes them a larger share of a big group\'s bill than a small one\'s.'
+        ]
+      },
+      {
+        heading: 'What the government charges on top',
+        id: 'entry-fees',
+        body: [
+          'Monument entry fees are set by the Archaeological Survey of India and by state governments. They are not operator margin, they are not negotiable, and on most tours they are not in the quoted price. They are also higher than most visitors expect.',
+          'These are the foreign-visitor rates at the monuments on the usual Delhi, Agra and Jaipur itineraries. Indian citizens pay a small fraction of each, and rates are revised periodically.'
+        ],
+        table: {
+          caption: 'Monument entry fees, foreign visitors',
+          headers: ['Monument', 'City', 'Entry fee'],
+          rows: [
+            ['Taj Mahal', 'Agra', '₹1,300 — ₹1,100 entry plus a ₹200 mausoleum supplement'],
+            ['Agra Fort', 'Agra', '₹600'],
+            ['Fatehpur Sikri', 'Agra', '₹600'],
+            ['Itimad-ud-Daulah (Baby Taj)', 'Agra', '₹310'],
+            ['Red Fort', 'Delhi', '₹600'],
+            ['Qutub Minar', 'Delhi', '₹600'],
+            ['Humayun\'s Tomb', 'Delhi', '₹600'],
+            ['City Palace', 'Jaipur', '₹700'],
+            ['Amber Fort', 'Jaipur', '₹500'],
+            ['Hawa Mahal', 'Jaipur', '₹200'],
+            ['Jantar Mantar', 'Jaipur', '₹200'],
+            ['Nahargarh Fort', 'Jaipur', '₹200']
+          ]
+        },
+        callout: {
+          title: 'What that adds up to on a real trip',
+          text: 'A same-day Taj Mahal trip visits the Taj and Agra Fort: ₹1,900 a head. A three-day Golden Triangle covering the Red Fort, the Taj Mahal, Agra Fort, Amber Fort and the City Palace comes to about ₹3,700 a head, before the smaller fees at places like Jama Masjid. Holders of SAARC and BIMSTEC passports pay ₹740 at the Taj Mahal rather than ₹1,300. If a quote does not say whether these are included, assume they are not and ask.'
+        }
+      },
+      {
+        heading: 'The questions a quote should already answer',
+        id: 'what-to-ask',
+        body: [
+          'You do not need to know the Indian tour market to judge a quote. You need the answers to six questions, and a straight operator will give all six without hesitating.'
+        ],
+        list: [
+          'Is this per person or for the whole group, and at what group size?',
+          'Are monument entry fees included, or payable at each gate?',
+          'Are expressway tolls, monument parking and the driver\'s allowance included? On the Delhi–Agra run the toll alone is somewhere around ₹450 to ₹750 each way for a car',
+          'Which hotel, by name, and what category? Not "heritage hotel" — the name',
+          'Is the guide licensed, and is the same guide with us all day or handed over at each city?',
+          'Are there any scheduled stops that are not sightseeing?'
+        ],
+        callout: {
+          title: 'The last one matters more than it looks',
+          text: 'An operator who answers the first five plainly and goes vague on the sixth has told you something. See below.'
+        }
+      },
+      {
+        heading: 'What a very cheap quote is actually paying for',
+        id: 'cheap-quotes',
+        body: [
+          'There is a floor under an honest price. A licensed guide, a car, a driver, fuel and tolls for a twelve-hour day cost what they cost. A quote well below that floor is not efficiency — the money is coming from somewhere else, and on the Delhi–Agra–Jaipur circuit it usually comes from commission.',
+          'The arrangement is ordinary and well established. A marble workshop in Agra, a gem or textile showroom in Jaipur, an emporium anywhere: the operator or driver brings you in and takes a percentage of what you spend. The price you are quoted on the piece has that commission built into it, which is why the same item costs a fraction as much somewhere nobody is being paid to take you there.',
+          'This is why an itinerary with a workshop or showroom visit scheduled into a sightseeing day is worth a question. Free time in a public bazaar is a different thing entirely — Johari Bazaar in Jaipur or Chandni Chowk in Delhi are places to wander, not places anyone is paid to deliver you to. The tell is a named workshop or showroom with a slot in the schedule.',
+          'If you want to shop, shop. Just know whether your tour price is quietly depending on it.'
+        ]
+      },
+      {
+        heading: 'Where paying more buys something, and where it does not',
+        id: 'worth-paying-for',
+        body: [
+          'Not every upgrade is worth the difference, and a few are worth more than the price list suggests.'
+        ],
+        table: {
+          caption: 'What the extra money actually gets you',
+          headers: ['Upgrade', 'Worth it?', 'Why'],
+          rows: [
+            ['A licensed guide over no guide', 'Usually yes', 'At the Taj Mahal, Fatehpur Sikri and Jantar Mantar the buildings do not explain themselves'],
+            ['A better hotel on a multi-day trip', 'Often yes', 'It is the biggest line in the quote and you spend a third of the trip in it'],
+            ['Private car over a joined group', 'Yes, if timing matters', 'Sunrise, a layover and anything built around a flight all need departure control'],
+            ['All-inclusive over paying entry fees at the gate', 'Neutral', 'Same money either way; it buys you not queueing at ticket windows'],
+            ['Meals included', 'Depends', 'Convenient on a long driving day, restrictive if you would rather choose'],
+            ['Welcome gifts and souvenirs', 'No', 'It is margin wearing a bow']
+          ]
+        }
+      }
+    ],
+    faqs: [
+      {
+        question: 'How much does a private Golden Triangle tour cost?',
+        answer:
+          'Ours starts at $210 per person for three days, $275 for four and $340 for five, including heritage hotels, a private car and a licensed guide. Monument entry fees are extra and come to roughly ₹3,700 a head across the circuit. The single biggest reason another operator\'s number differs from ours is hotel category, followed by how many of you are travelling.'
+      },
+      {
+        question: 'Are monument entry fees included in Indian tour prices?',
+        answer:
+          'Usually not, and quotes often do not say so. They are a real line: ₹1,300 at the Taj Mahal for a foreign visitor, ₹600 each at the Red Fort, Qutub Minar, Humayun\'s Tomb, Agra Fort and Fatehpur Sikri, ₹700 at Jaipur\'s City Palace, ₹500 at Amber Fort. Our all-inclusive day rate of $120 has them folded in; our other prices do not. Always ask rather than assume.'
+      },
+      {
+        question: 'Why do two operators quote completely different prices for the same itinerary?',
+        answer:
+          'Five things account for almost all of it: hotel category, group size, whether monument entry fees are inside the price, whether tolls, parking and the driver\'s allowance are inside it, and whether the tour is genuinely private or a seat on a group departure. Make two quotes answer those five questions before putting the numbers side by side.'
+      },
+      {
+        question: 'Is a private tour cheaper per person for a group?',
+        answer:
+          'Considerably. The guide and the car are day rates that do not change with the number of passengers, so the cost divides across the group. A solo traveller carries the whole day and is quoted well above the starting price; four people land close to it. Monument entry fees are the exception — they are per head and do not fall at all.'
+      },
+      {
+        question: 'Why are some India tour prices suspiciously low?',
+        answer:
+          'Because a licensed guide, car, driver, fuel and tolls for a twelve-hour day have a floor, and a price below it is being subsidised. On the Delhi–Agra–Jaipur circuit that subsidy is normally commission from a marble workshop, gem showroom or emporium built into the schedule. It is legal and common; it just means the itinerary is partly a sales route. A scheduled named workshop is the tell — free time in a public bazaar is not.'
+      },
+      {
+        question: 'Should a tour price include tolls and parking?',
+        answer:
+          'It should, and you should ask. The Yamuna Expressway toll between Delhi and Agra runs somewhere around ₹450 to ₹750 each way for a car, with monument parking and a driver\'s allowance on top. Individually small, collectively real, and an operator who leaves them out will present them in Agra when declining is no longer an option. Ours are inside the quoted price.'
+      },
+      {
+        question: 'Do I pay a deposit, and when?',
+        answer:
+          'Most of our day tours can be reserved with no prepayment — you pay on the day. Free cancellation applies up to 24 hours before the tour starts. Multi-day trips involve hotel bookings, so those are arranged case by case and we tell you the terms before anything is confirmed.'
+      },
+      {
+        question: 'Is it cheaper to book a tour in India after arriving?',
+        answer:
+          'Sometimes a little, and it costs you the things worth having. Booking on arrival means no sunrise slot at the Taj Mahal without luck, no Gatimaan Express seat in high season — those go two to four weeks ahead — and no way to check whether the operator is licensed before you are standing in front of them. The saving is small and the downside is the whole day.'
+      }
+    ],
+    related: [
+      {
+        label: 'Hire a Licensed Guide and Private Car',
+        to: '/guide-booking',
+        note: 'The four day rates in the table above — guide only at $25 through to all-inclusive with entry fees at $120.'
+      },
+      {
+        label: 'Same Day Taj Mahal Tour by Car',
+        to: '/plans/same-day-taj-car',
+        note: 'From $45 per person, tolls and parking inside the price. The ₹1,900 of entry fees at the Taj Mahal and Agra Fort are not.'
+      },
+      {
+        label: '3 Day Golden Triangle Tour',
+        to: '/plans/golden-triangle-3d',
+        note: 'From $210 per person with heritage hotels, a private car and a licensed guide. Ask us what it comes to at your group size before you compare it with anything.'
+      }
+    ],
+    seeAlso: [
+      { label: 'Do you need a guide at the Taj Mahal?', to: '/guides/do-you-need-a-guide-taj-mahal' },
+      { label: 'Can you do the Golden Triangle without a tour?', to: '/guides/golden-triangle-without-a-tour' },
+      { label: 'Common tourist scams in Delhi', to: '/guides/delhi-tourist-scams' },
+      { label: 'Delhi to Agra: train, car or bus', to: '/guides/delhi-to-agra' },
+      { label: 'Is the Golden Triangle worth it?', to: '/guides/is-golden-triangle-worth-it' }
+    ]
   }
 ];
