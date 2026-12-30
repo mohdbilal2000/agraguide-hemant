@@ -230,8 +230,7 @@ export const TOURS: Tour[] = [
       { time: '09:50 AM', activity: 'Arrive Agra Cantt, meet your guide' },
       { time: '10:15 AM', activity: 'Taj Mahal in-depth guided tour' },
       { time: '01:00 PM', activity: 'Lunch at heritage restaurant' },
-      { time: '02:00 PM', activity: 'Agra Fort guided exploration' },
-      { time: '04:00 PM', activity: 'Visit local marble craft workshop' },
+      { time: '02:00 PM', activity: 'Agra Fort guided exploration, then unhurried time before the train' },
       { time: '05:00 PM', activity: 'Transfer to Agra Cantt station' },
       { time: '05:45 PM', activity: 'Return by Gatimaan Express to Delhi' },
       { time: '07:30 PM', activity: 'Arrive Delhi, drop-off at hotel' }
@@ -822,7 +821,7 @@ export const TOURS: Tour[] = [
     price: 340,
     image: '/taj-mahal-couple.webp',
     category: 'Golden Triangle',
-    highlights: ['Comprehensive Delhi tour', 'Fatehpur Sikri UNESCO site', 'Jaipur shopping experience', 'All meals & luxury stays'],
+    highlights: ['Comprehensive Delhi tour', 'Fatehpur Sikri UNESCO site', 'Sunrise at the Taj Mahal', 'All meals & luxury stays'],
     itinerary: [
       { time: 'Day 1 — 09:00 AM', activity: 'Old Delhi: Red Fort, Jama Masjid, rickshaw ride' },
       { time: 'Day 1 — 02:00 PM', activity: 'New Delhi: India Gate, Qutub Minar' },
@@ -834,12 +833,12 @@ export const TOURS: Tour[] = [
       { time: 'Day 4 — 09:00 AM', activity: 'Amber Fort, City Palace, Jantar Mantar' },
       { time: 'Day 4 — 02:00 PM', activity: 'Hawa Mahal, Johari Bazaar shopping' },
       { time: 'Day 4 — 05:00 PM', activity: 'Sunset at Nahargarh Fort' },
-      { time: 'Day 5 — 09:00 AM', activity: 'Jaipur textile & gem workshop visits' },
+      { time: 'Day 5 — 09:00 AM', activity: 'Free morning in Jaipur, with a Jal Mahal photo stop on the way out if you want it' },
       { time: 'Day 5 — 12:00 PM', activity: 'Depart for Delhi, drop-off at airport/hotel' }
     ],
     overview: [
       "Five days is where the Golden Triangle stops being a circuit you complete and starts being a trip you take. The route is the same three cities, but the Taj Mahal happens at sunrise rather than mid-morning, Delhi gets both halves — the Mughal north and the colonial and medieval south — and Jaipur gets a full day plus an evening.",
-      "The additions on this version are mostly about texture rather than more monuments. Qutub Minar and Humayun's Tomb on the Delhi day, an evening at leisure in Agra before the early start, and time with Jaipur's textile and gem workshops, which is the part of the city that still works the way it did.",
+      "The additions on this version are mostly about texture rather than more monuments. Qutub Minar and Humayun's Tomb on the Delhi day, an evening at leisure in Agra before the early start, and an unscheduled morning in Jaipur at the end rather than a dash for the Delhi road.",
       "If you have five days and this is your first trip to North India, this is the version that leaves you with the fewest regrets. Shorter is entirely possible; this is simply the length at which nothing has to be cut."
     ],
     included: [
@@ -883,7 +882,7 @@ export const TOURS: Tour[] = [
       },
       {
         "question": "What does the 5 day version add over the 4 day one?",
-        "answer": "Sunrise at the Taj Mahal rather than a mid-morning visit, Qutub Minar and Humayun's Tomb added to the Delhi day, an evening at leisure in Agra, and time with Jaipur's textile and gem workshops. It is mostly depth rather than extra monuments."
+        "answer": "Sunrise at the Taj Mahal rather than a mid-morning visit, Qutub Minar and Humayun's Tomb added to the Delhi day, an evening at leisure in Agra, and a free final morning in Jaipur. It is mostly depth rather than extra monuments."
       },
       {
         "question": "Are hotels and meals included?",
