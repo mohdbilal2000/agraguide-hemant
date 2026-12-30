@@ -47,7 +47,7 @@ const Footer: React.FC = () => {
             <h4 className="text-xl font-bold playfair mb-10 text-brand-gold">Company</h4>
             <ul className="space-y-4 text-white/70 text-sm font-medium">
               <li><Link to="/about" className="hover:text-brand-gold transition-colors">About Us</Link></li>
-              <li><Link to="/blog" className="hover:text-brand-gold transition-colors">Heritage Blog</Link></li>
+              <li><Link to="/guides" className="hover:text-brand-gold transition-colors">Travel Guides</Link></li>
               <li><Link to="/contact" className="hover:text-brand-gold transition-colors">Contact Support</Link></li>
               <li><Link to="/faq" className="hover:text-brand-gold transition-colors">Travel FAQs</Link></li>
               <li><Link to="/digital-card" className="hover:text-brand-gold transition-colors">Digital ID</Link></li>

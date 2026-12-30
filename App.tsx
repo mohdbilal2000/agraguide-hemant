@@ -19,8 +19,6 @@ const FAQ = lazy(() => import('./pages/FAQ'));
 const DigitalCard = lazy(() => import('./pages/DigitalCard'));
 const GuideBooking = lazy(() => import('./pages/GuideBooking'));
 const Destinations = lazy(() => import('./pages/Destinations'));
-const Blog = lazy(() => import('./pages/Blog'));
-const BlogDetail = lazy(() => import('./pages/BlogDetail'));
 const Services = lazy(() => import('./pages/Services'));
 const About = lazy(() => import('./pages/About'));
 const Reviews = lazy(() => import('./pages/Reviews'));
@@ -86,8 +84,6 @@ const App: React.FC = () => {
             <Route path="/destinations" element={<Destinations />} />
             <Route path="/booking" element={<Booking />} />
             <Route path="/services" element={<Services />} />
-            <Route path="/blog" element={<Blog />} />
-            <Route path="/blog/:id" element={<BlogDetail />} />
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/faq" element={<FAQ />} />

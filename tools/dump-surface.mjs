@@ -1,9 +1,9 @@
 /* Dumps everything the site currently says it is about, so a search query can
    be checked against it: slugs, titles, section headings and FAQ questions for
-   guides, plus tour pages, destinations, blog posts and the site-wide FAQ.
+   guides, plus tour pages, destinations and the site-wide FAQ.
    Written as JSON for the gap analysis. */
 import { GUIDES } from '../guides.ts';
-import { TOURS, DESTINATIONS, BLOG_POSTS, FAQS } from '../constants.tsx';
+import { TOURS, DESTINATIONS, FAQS } from '../constants.tsx';
 import fs from 'node:fs';
 
 const entry = (url, titles, headings = [], faqs = []) => ({
@@ -24,7 +24,6 @@ const out = [
   ),
   ...(TOURS ?? []).map(t => entry(`/plans/${t.id}`, [t.title], t.highlights ?? [])),
   ...(DESTINATIONS ?? []).map(d => entry(`/destinations`, [d.name ?? d.title])),
-  ...(BLOG_POSTS ?? []).map(b => entry(`/blog/${b.slug ?? ''}`, [b.title])),
   entry('/faq', ['Frequently asked questions'], [], (FAQS ?? []).map(f => f.question ?? f.q)),
 ];
 

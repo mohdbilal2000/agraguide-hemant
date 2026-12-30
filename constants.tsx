@@ -1,4 +1,4 @@
-import { Tour, Destination, Review, BlogPost, GuidePackage } from './types';
+import { Tour, Destination, Review, GuidePackage } from './types';
 
 // Shown wherever a price appears. Prices are indicative starting points only —
 // monument entry fees and optional add-ons are extra, and the final quote
@@ -14,7 +14,7 @@ export const GUIDE_PACKAGES: GuidePackage[] = [
     name: 'Guide Only',
     price: '$25',
     color: 'gray',
-    features: ['Approved Govt. Guide', 'Monument History', 'Shopping Assistance', 'Local Hidden Gems'],
+    features: ['Approved Govt. Guide', 'Monument History', 'Shopping Assistance', 'Meet at the Gate'],
     icon: 'Users'
   },
   {
@@ -48,7 +48,7 @@ export const TOURS: Tour[] = [
   {
     id: 'sunrise-taj-tour',
     title: 'Sunrise Taj Mahal Private Tour',
-    description: 'Witness the breathtaking sunrise at the Taj Mahal. Depart from Delhi early morning and experience the iconic monument bathed in golden light, followed by a guided tour of Agra Fort.',
+    description: 'A 3:00 AM start from Delhi, because no train reaches Agra in time for sunrise. Back by about 4:00 PM. Private car, licensed guide, and Agra Fort after the Taj Mahal.',
     duration: '12 Hours',
     price: 45,
     image: '/taj-mahal-reflection.webp',
@@ -134,7 +134,7 @@ export const TOURS: Tour[] = [
   {
     id: 'same-day-taj-car',
     title: 'Same Day Taj Mahal Tour by Car',
-    description: 'A comfortable day trip to the Taj Mahal from Delhi by private AC car with an expert guide. Visit the Taj Mahal, Agra Fort, and enjoy local cuisine.',
+    description: 'Leaves Delhi at 6:00 AM and back around 7:30 PM — roughly twelve hours door to door. Private AC car, licensed guide, the Taj Mahal and Agra Fort, and the pickup time is yours to move.',
     duration: '12 Hours',
     price: 45,
     image: '/taj-mahal-dawn.webp',
@@ -218,7 +218,7 @@ export const TOURS: Tour[] = [
   {
     id: 'same-day-taj-train',
     title: 'Same Day Taj Mahal Tour by Gatimaan or Vande Bharat Express',
-    description: 'Travel to Agra by Gatimaan Express from Delhi for a hassle-free day trip to the Taj Mahal. The fastest and most scenic route to experience Agra\'s heritage.',
+    description: 'Gatimaan, Vande Bharat or Shatabdi — whichever actually runs on your date — with your guide and car waiting at Agra Cantt. Ninety minutes each way instead of three hours, at the cost of a fixed arrival and a fixed return.',
     duration: '13 Hours',
     price: 65,
     image: '/taj-mahal-couple.webp',
@@ -304,7 +304,7 @@ export const TOURS: Tour[] = [
   {
     id: 'same-day-jaipur',
     title: 'Same Day Jaipur Tour from Delhi',
-    description: 'Explore the Pink City of Jaipur in a single day, visiting its majestic forts, vibrant bazaars, and stunning palaces — all with a private guide and AC transport.',
+    description: 'Fourteen hours door to door: a 5:00 AM start and back around 10:00 PM, because Jaipur is further from Delhi than Agra is. Amber Fort, City Palace and the Hawa Mahal with a licensed guide.',
     duration: '14 Hours',
     price: 55,
     image: '/rajasthan-palace-hotel.webp',
@@ -387,7 +387,7 @@ export const TOURS: Tour[] = [
   {
     id: 'overnight-taj-tour',
     title: 'Delhi Overnight Taj Mahal Tour',
-    description: 'An overnight tour from Delhi to Agra, giving you ample time to explore the Taj Mahal at both sunrise and sunset, plus surrounding heritage attractions.',
+    description: 'The Taj Mahal at sunset and again at sunrise, which no day trip can do. One night in Agra, Mehtab Bagh across the river in the evening, all meals included.',
     duration: '2 Days / 1 Night',
     price: 105,
     image: '/taj-mahal-dawn.webp',
@@ -470,7 +470,7 @@ export const TOURS: Tour[] = [
   {
     id: 'agra-wildlife-sos',
     title: 'Agra Heritage & Wildlife SOS Tour',
-    description: 'Combine the Taj Mahal visit with a heartwarming trip to the Wildlife SOS Elephant Conservation Center. A unique blend of heritage and wildlife.',
+    description: 'The Taj Mahal on day one, the Wildlife SOS rescued-elephant centre on day two. One night in Agra and all meals included. It is the trip we offer instead of an elephant ride at Amber Fort.',
     duration: '2 Days / 1 Night',
     price: 125,
     image: '/ranthambore-tiger.webp',
@@ -553,7 +553,7 @@ export const TOURS: Tour[] = [
   {
     id: 'agra-fatehpur-sikri',
     title: 'Agra & Fatehpur Sikri Heritage Tour',
-    description: 'Explore the Taj Mahal and the abandoned Mughal city of Fatehpur Sikri over two leisurely days. Walk through centuries of Mughal grandeur.',
+    description: 'Fatehpur Sikri sits 40 km west of Agra and does not fit a day trip by train. Two days covers it and the Taj Mahal without watching the clock, with one night in Agra and meals included.',
     duration: '2 Days / 1 Night',
     price: 95,
     image: '/taj-mahal-reflection.webp',
@@ -638,8 +638,8 @@ export const TOURS: Tour[] = [
   // ─── GOLDEN TRIANGLE ───
   {
     id: 'golden-triangle-3d',
-    title: '3 Day Golden Triangle Express',
-    description: 'The classic Delhi-Agra-Jaipur circuit in 3 action-packed days covering India\'s most iconic landmarks. Perfect for travelers short on time.',
+    title: '3 Day Golden Triangle Tour',
+    description: 'Delhi, Agra and Jaipur across three days and two nights. Red Fort, Jama Masjid and Chandni Chowk on day one, the Taj Mahal on day two, the Jaipur forts and palaces on day three. Heritage hotels, licensed guide and private car throughout.',
     duration: '3 Days / 2 Nights',
     price: 210,
     image: '/india-gate-group.webp',
@@ -730,7 +730,7 @@ export const TOURS: Tour[] = [
   {
     id: 'golden-triangle-4d',
     title: '4 Day Golden Triangle Tour',
-    description: 'A relaxed pace through the Golden Triangle with more time at each destination. Explore Delhi, Agra, and Jaipur without rushing.',
+    description: 'The same three cities as the three-day itinerary with a fourth day added, which buys more time in each city rather than more cities. Delhi, Agra and Jaipur over four days, with all meals and heritage hotel stays.',
     duration: '4 Days / 3 Nights',
     price: 275,
     image: '/red-fort-delhi.webp',
@@ -817,7 +817,7 @@ export const TOURS: Tour[] = [
   {
     id: 'golden-triangle-5d',
     title: '5 Day Golden Triangle Tour',
-    description: 'The most comprehensive Golden Triangle experience with hidden gems, local experiences, and time to truly absorb each city\'s unique character.',
+    description: 'Five days, with the extra time going to Fatehpur Sikri and a longer stop in Jaipur rather than to more driving. Delhi, Agra, Fatehpur Sikri and Jaipur, all meals and hotels included.',
     duration: '5 Days / 4 Nights',
     price: 340,
     image: '/taj-mahal-couple.webp',
@@ -902,7 +902,7 @@ export const TOURS: Tour[] = [
   {
     id: 'golden-triangle-tiger',
     title: '5 Day Golden Triangle with Tiger Safari',
-    description: 'Combine the Golden Triangle with a thrilling tiger safari at Ranthambore National Park. Heritage, history, and wildlife all in one epic journey.',
+    description: 'The Golden Triangle with two game drives in Ranthambore National Park. Park permits and a naturalist are included; the zone and vehicle you get are the forest department’s allocation, not an operator’s.',
     duration: '5 Days / 4 Nights',
     price: 395,
     image: '/ranthambore-tiger.webp',
@@ -985,7 +985,7 @@ export const TOURS: Tour[] = [
   {
     id: 'golden-triangle-udaipur',
     title: '6 Day Golden Triangle with Udaipur',
-    description: 'Extend the Golden Triangle to include the romantic city of Udaipur — the Venice of the East. Palaces, lakes, and timeless beauty await.',
+    description: 'Six days, because Udaipur sits around 650 km southwest of Jaipur — a long day by road or a short flight, and we will price both. Lake Pichola and the City Palace after the Golden Triangle.',
     duration: '6 Days / 5 Nights',
     price: 450,
     image: '/rajasthan-palace-hotel.webp',
@@ -1066,7 +1066,7 @@ export const TOURS: Tour[] = [
   {
     id: 'rajasthan-7d',
     title: '7 Day Royal Rajasthan Tour',
-    description: 'Explore the royal state of Rajasthan — majestic forts, colorful bazaars, and desert landscapes across Jaipur, Jodhpur, and Udaipur.',
+    description: 'Jaipur, Jodhpur and Udaipur over seven days, with the driving spread across the week rather than stacked into two long days. Palace hotel stays, all meals and private transport throughout.',
     duration: '7 Days / 6 Nights',
     price: 520,
     image: '/rajasthan-palace-hotel.webp',
@@ -1146,7 +1146,7 @@ export const TOURS: Tour[] = [
   {
     id: 'rajasthan-8d',
     title: '8 Day Royal Rajasthan Tour',
-    description: 'A deeper dive into Rajasthan\'s royal heritage with Pushkar and Jaisalmer included. Desert safaris, sacred lakes, and mighty fortresses.',
+    description: 'Adds Jaisalmer and the Thar Desert to the Rajasthan circuit — a camel ride out to the dunes for sunset and a night at a desert camp, which is why most people choose this over the seven-day. Eight days, all meals, palace hotels.',
     duration: '8 Days / 7 Nights',
     price: 595,
     image: '/chai-stop-with-driver.webp',
@@ -1228,7 +1228,7 @@ export const TOURS: Tour[] = [
   {
     id: 'rajasthan-9d',
     title: '9 Day Royal Rajasthan Tour',
-    description: 'The complete Rajasthan experience covering all major cities and hidden gems. From desert dunes to lake palaces, see it all.',
+    description: 'Nine days, adding Mount Abu and the Ranakpur Jain temples to the Rajasthan route. Desert camel safari, palace and heritage hotel stays, all meals and private transport.',
     duration: '9 Days / 8 Nights',
     price: 665,
     image: '/rajasthan-palace-hotel.webp',
@@ -1310,7 +1310,7 @@ export const TOURS: Tour[] = [
   {
     id: 'rajasthan-12d',
     title: '12 Day Grand Rajasthan Tour',
-    description: 'The ultimate Rajasthan journey — every palace, every fort, every experience across the golden desert state. The most comprehensive royal tour available.',
+    description: 'Twelve days across Rajasthan, with desert camping and palace hotel stays. Our longest itinerary, and the one that reaches the cities the shorter routes have to leave out.',
     duration: '12 Days / 11 Nights',
     price: 880,
     image: '/india-gate-group.webp',
@@ -1397,7 +1397,7 @@ export const TOURS: Tour[] = [
   {
     id: 'taj-photography-tour',
     title: 'Taj Mahal Photography Tour',
-    description: 'A dedicated photography tour of the Taj Mahal with expert guides who know the best angles, timing, and hidden viewpoints for stunning shots.',
+    description: 'A 4:00 AM departure from Delhi, because first light at the Taj Mahal cannot be reached any other way. Twelve hours, private car, and a guide who works the monument daily and knows which viewpoints are open.',
     duration: '12 Hours',
     price: 120,
     image: '/taj-mahal-reflection.webp',
@@ -1479,7 +1479,7 @@ export const TOURS: Tour[] = [
   {
     id: 'delhi-photography-tour',
     title: 'Delhi Street & Heritage Photography Tour',
-    description: 'Capture the vibrant streets, historic monuments, and hidden corners of Delhi with a local photography guide. Perfect for enthusiasts and pros.',
+    description: 'Starts at Jama Masjid at 6:00 AM while the courtyards are still empty and ends at India Gate in the evening light. Old Delhi lanes, Humayun’s Tomb and Qutub Minar in between. Ten hours.',
     duration: '10 Hours',
     price: 110,
     image: '/humayuns-tomb-family.webp',
@@ -1901,30 +1901,6 @@ export const DESTINATIONS: Destination[] = [
   }
 ];
 
-export const BLOG_POSTS: BlogPost[] = [
-  {
-    id: 'b1',
-    slug: 'taj-mahal-timing-guide',
-    title: 'Insider Guide: The Best Time to Visit Taj Mahal in 2026',
-    excerpt: 'Avoid the crowds and find the perfect light. Learn our secret tips for the ultimate Taj experience.',
-    content: 'The Taj Mahal is best visited during the cooler months between October and March. Sunrise is the absolute prime time for photography, as the white marble reflects the soft morning glow...',
-    category: 'Travel Tips',
-    image: '/taj-mahal-dawn.webp',
-    date: 'August 18, 2026',
-    author: 'Hemant Kumar'
-  },
-  {
-    id: 'b2',
-    slug: 'agra-food-guide',
-    title: 'Top 5 Local Food Delicacies in Agra',
-    excerpt: 'Beyond the monuments, Agra offers a culinary journey you cannot miss. Try Petha, Bedai, and Mughlai Parathas.',
-    content: 'Agra is a paradise for street food lovers. The legendary Agra Petha, made from ash gourd, comes in dozens of varieties like Pan Petha and Saffron Petha...',
-    category: 'Cuisine',
-    image: '/chai-stop-with-driver.webp',
-    date: 'July 22, 2026',
-    author: 'Hemant Kumar'
-  }
-];
 
 /**
  * Live figures from the Google Business Profile — the single source of truth for

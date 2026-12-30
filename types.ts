@@ -68,17 +68,6 @@ export interface Review {
   source?: 'Google';
 }
 
-export interface BlogPost {
-  id: string;
-  title: string;
-  slug: string;
-  excerpt: string;
-  content?: string;
-  image: string;
-  date: string;
-  category: string;
-  author: string;
-}
 
 /* ── Travel guides (evergreen reference content at /guides) ──────────────
    Deliberately structured rather than one content string: these pages carry
