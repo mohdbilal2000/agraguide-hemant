@@ -2052,7 +2052,7 @@ export const FAQS = [
   {
     question: "Is it safe for solo female travellers?",
     answer:
-      "Yes, and it is a large part of who we host. You are with a licensed guide and a known driver for the whole day, pickup and drop are at your hotel door rather than a public meeting point, and you have a direct WhatsApp line to us throughout. Female guides are available on request. If you would like your itinerary and vehicle details shared with someone at home before the tour, just ask."
+      "Yes, and it is a large part of who we host. You are with a licensed guide and a known driver for the whole day, pickup and drop are at your hotel door rather than a public meeting point, and you have a direct WhatsApp line to us throughout. A female guide can be requested at booking, at no extra charge and subject to availability on your date. If you would like your itinerary and vehicle details shared with someone at home before the tour, just ask."
   },
   {
     question: "What vehicle will we get, and is it air-conditioned?",

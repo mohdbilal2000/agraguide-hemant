@@ -758,7 +758,7 @@ export const GUIDES: Guide[] = [
         id: 'how-we-work',
         body: [
           'Most of the risks above come from the gaps — the walk from the station, the taxi you did not arrange, the stranger at the gate. A guided day removes the gaps rather than the city.',
-          'On [our tours](/plans) you are with a Ministry of Tourism licensed guide and a driver we work with regularly, for the whole day. Pickup and drop are at your hotel door, not a public meeting point. You have a direct WhatsApp line to us throughout, and [female guides can be requested](/guide-booking) at booking with no extra charge.',
+          'On [our tours](/plans) you are with a Ministry of Tourism licensed guide and a driver we work with regularly, for the whole day. Pickup and drop are at your hotel door, not a public meeting point. You have a direct WhatsApp line to us throughout, and [a female guide can be requested](/guide-booking) at booking, at no extra charge and subject to availability on your date.',
           'We do not run commission shopping stops. If you want to shop, tell us and we will take you somewhere good — but it will not appear in your itinerary uninvited.',
           'If you would like your itinerary, vehicle number and guide details shared with someone at home before the tour, ask. We do this often and think more people should.'
         ]
@@ -810,7 +810,7 @@ export const GUIDES: Guide[] = [
       {
         label: 'Hire a Licensed Delhi Guide',
         to: '/guide-booking',
-        note: 'Guide-only or guide with a car, female guides available on request at no extra charge.'
+        note: 'Guide-only or guide with a car. A female guide can be requested at no extra charge, subject to availability on your date.'
       }
     ],
     seeAlso: [
@@ -2131,7 +2131,7 @@ export const GUIDES: Guide[] = [
       {
         "label": "Hire a Licensed Guide and Private Car",
         "to": "/guide-booking",
-        "note": "Female guides available on request at no extra charge, hotel-door pickup and drop, and itinerary details sent to someone at home if you want them."
+        "note": "A female guide on request at no extra charge, subject to availability on your date, hotel-door pickup and drop, and itinerary details sent to someone at home if you want them."
       },
       {
         "label": "Delhi Unveiled: Private Full Day Heritage Tour",
