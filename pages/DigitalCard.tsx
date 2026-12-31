@@ -2,8 +2,9 @@ import React, { useState } from 'react';
 import { useCopyEmail } from '../components/EmailLink';
 import {
   Phone, Mail, Globe, MapPin,
-  Share2, Check, ShieldCheck, Instagram
+  Share2, Check, ShieldCheck, Instagram, Star
 } from 'lucide-react';
+import { GOOGLE_LISTING_URL, GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '../constants';
 import OptimizedImage from '../components/OptimizedImage';
 import SEO from '../components/SEO';
 
@@ -71,7 +72,24 @@ const DigitalCard: React.FC = () => {
             </div>
           </div>
 
+          {/* This card is handed over at the end of a tour, so the review ask
+              is the first thing on it and the only gold button. Everything
+              below it is for later -- a return trip, or a friend who asks. */}
           <div className="space-y-3">
+            <a
+              href={GOOGLE_LISTING_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-4 p-4 bg-brand-gold text-brand-dark rounded-2xl shadow-sm hover:brightness-95 transition-all"
+            >
+              <Star className="shrink-0 fill-brand-dark" size={20} aria-hidden="true" />
+              <span className="flex-grow">
+                <span className="font-bold inter block">Leave a review</span>
+                <span className="text-xs opacity-75 inter">
+                  {GOOGLE_RATING} from {GOOGLE_REVIEW_COUNT} on Google · takes a minute
+                </span>
+              </span>
+            </a>
             <a href={`tel:${PHONE}`} className="flex items-center gap-4 p-4 bg-white rounded-2xl shadow-sm border border-brand-dark/5 hover:bg-brand-primary hover:text-white transition-all group">
               <Phone className="text-brand-primary group-hover:text-white shrink-0" size={20} aria-hidden="true" />
               <span className="font-bold inter">+91 92175 19989</span>
