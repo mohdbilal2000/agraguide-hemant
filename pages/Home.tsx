@@ -82,7 +82,7 @@ const schema = [
     <div className="w-full flex flex-col overflow-x-hidden">
       <SEO
         title="Taj Mahal & Golden Triangle Tours with Local Experts"
-        description="Private Taj Mahal, Agra, Delhi & Jaipur tours from $40 with government-licensed local guides. Sunrise tours, same-day trips from Delhi, and luxury Golden Triangle packages since 2015."
+        description="Private Taj Mahal, Agra, Delhi & Jaipur tours from $35 with government-licensed local guides. Sunrise tours, same-day trips from Delhi, and luxury Golden Triangle packages since 2015."
         canonical="/"
         schema={schema}
       />

@@ -9,13 +9,13 @@ const slides = [
     image: '/taj-mahal-dawn.webp',
     alt: 'The Taj Mahal at sunrise reflected in the long pool, Agra, India',
     eyebrow: 'Agra · Sunrise Tours',
-    subtitle: 'Step beyond the crowds with Agra’s premier heritage storytellers.'
+    subtitle: 'Sunrise at the Taj is only reachable by road — a 3am start from Delhi, which we make most mornings.'
   },
   {
-    image: '/rajasthan-palace-hotel.webp',
-    alt: 'Hawa Mahal palace facade in Jaipur on the Golden Triangle route',
-    eyebrow: 'Delhi · Agra · Jaipur',
-    subtitle: 'A seamless luxury passage through Delhi, Agra, and Jaipur.'
+    image: '/chai-shop-group.webp',
+    alt: 'Four guests with cups of chai at a stall in Chandni Chowk, Old Delhi',
+    eyebrow: 'Old Delhi · Chandni Chowk',
+    subtitle: 'A licensed guide, a private car, and the chai stop that never makes it onto an itinerary.'
   }
 ];
 
@@ -102,7 +102,7 @@ const Hero: React.FC = () => {
                 to="/plans"
                 className="bg-brand-primary text-white px-10 py-5 rounded-2xl font-bold flex items-center justify-center gap-3 shadow-2xl hover:bg-white hover:text-brand-dark hover:-translate-y-0.5 transition-all group text-sm uppercase tracking-widest"
               >
-                Explore Tours from $40 <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" aria-hidden="true" />
+                Explore Tours from $35 <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" aria-hidden="true" />
               </Link>
               <Link
                 to="/guide-booking"

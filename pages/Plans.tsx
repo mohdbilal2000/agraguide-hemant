@@ -124,7 +124,7 @@ const Plans: React.FC = () => {
     <div className="pt-24 md:pt-32 pb-24 bg-brand-bg min-h-screen">
       <SEO
         title="Tour Packages & Prices — Taj Mahal, Agra & Golden Triangle"
-        description={`Compare ${TOURS.length} private tours: same-day Taj Mahal trips from $40, Golden Triangle packages, Rajasthan circuits and photography tours. Licensed guides, free cancellation.`}
+        description={`Compare ${TOURS.length} private tours: same-day Taj Mahal trips from $45, Golden Triangle packages, Rajasthan circuits and photography tours. Licensed guides, free cancellation.`}
         canonical="/plans"
         schema={listSchema}
       />
