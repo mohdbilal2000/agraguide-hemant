@@ -29,6 +29,9 @@ const Contact: React.FC = () => {
   const [form, setForm] = useState({
     name: '',
     email: '',
+    /** Optional. An email from an unknown Indian business to a traveller
+     *  abroad is easy to miss; a WhatsApp number can be answered in minutes. */
+    phone: '',
     subject: SUBJECTS[0],
     message: '',
   });
@@ -44,6 +47,7 @@ const Contact: React.FC = () => {
       `Hello Indiventure Travellers,\n\n` +
         `Name: ${form.name}\n` +
         `Email: ${form.email}\n` +
+        (form.phone ? `Phone / WhatsApp: ${form.phone}\n` : '') +
         `Subject: ${form.subject}\n\n` +
         `${form.message}`
     );
@@ -70,7 +74,7 @@ const Contact: React.FC = () => {
             from_name: form.name,
             email: form.email,
             subject: `[Website enquiry] ${form.subject}`,
-            message: form.message,
+            message: `Phone / WhatsApp: ${form.phone || 'not given'}\n\n${form.message}`,
           }),
         });
       } catch {
@@ -214,6 +218,21 @@ const Contact: React.FC = () => {
                           placeholder="email@address.com"
                         />
                       </div>
+                    </div>
+                    <div>
+                      <label htmlFor="phone" className="text-xs font-bold mb-2 block uppercase tracking-widest text-gray-400">
+                        Phone or WhatsApp <span className="normal-case tracking-normal font-normal text-gray-300">(optional, with country code)</span>
+                      </label>
+                      <input
+                        id="phone"
+                        name="phone"
+                        type="tel"
+                        autoComplete="tel"
+                        value={form.phone}
+                        onChange={update('phone')}
+                        className="w-full p-4 rounded-xl border border-gray-100 bg-gray-50 outline-none focus:bg-white focus:border-brand-primary transition-all font-medium"
+                        placeholder="+44 7700 900000"
+                      />
                     </div>
                     <div>
                       <label htmlFor="subject" className="text-xs font-bold mb-2 block uppercase tracking-widest text-gray-400">Subject</label>

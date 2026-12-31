@@ -5,7 +5,7 @@ import {
   CheckCircle2, Clock, MapPin,
   Star, MessageCircle, ArrowLeft, Shield, Award, CalendarCheck, BookOpen, ArrowRight, XCircle
 } from 'lucide-react';
-import { TOURS, PRICE_DISCLAIMER } from '../constants';
+import { TOURS, PRICE_DISCLAIMER, REVIEWS, GOOGLE_RATING, GOOGLE_REVIEW_COUNT } from '../constants';
 import { GUIDES } from '../guides';
 import OptimizedImage from '../components/OptimizedImage';
 import SEO, { SITE_URL } from '../components/SEO';
@@ -41,6 +41,18 @@ const PlanDetail: React.FC = () => {
   const relatedGuides = GUIDES.filter(g =>
     g.related.some(r => r.to === `/plans/${tour.id}`)
   );
+
+  /* Three reviews, chosen by a hash of the tour id rather than at random, so
+     different tours show different ones and every prerender of a given tour
+     shows the same three. These are the reviews we hold in full text; the
+     count beside them is the live Google total. */
+  const tourReviews = React.useMemo(() => {
+    if (REVIEWS.length === 0) return [];
+    const offset = [...tour.id].reduce((n, c) => n + c.charCodeAt(0), 0) % REVIEWS.length;
+    return Array.from({ length: Math.min(3, REVIEWS.length) }, (_, i) =>
+      REVIEWS[(offset + i) % REVIEWS.length]
+    );
+  }, [tour.id]);
 
   // An Offer without priceValidUntil is treated as stale after a while.
   // Rolls forward automatically to the end of the current year.
@@ -245,6 +257,46 @@ const PlanDetail: React.FC = () => {
                     </div>
                   ))}
                 </div>
+              </section>
+            )}
+
+            {/* Social proof belongs on the page where the decision is made.
+                Until now the reviews lived only on the home page and /reviews,
+                so the page someone reads before spending several hundred
+                dollars carried none at all. */}
+            {tourReviews.length > 0 && (
+              <section className="bg-white rounded-[2rem] p-8 md:p-14 shadow-soft border border-brand-dark/5" aria-labelledby="reviews-heading">
+                <div className="flex flex-wrap items-baseline justify-between gap-3 mb-8">
+                  <h2 id="reviews-heading" className="text-3xl font-bold playfair">What guests say</h2>
+                  <span className="inline-flex items-center gap-2 text-sm font-bold text-brand-dark">
+                    <Star size={16} className="text-brand-gold fill-brand-gold" aria-hidden="true" />
+                    {GOOGLE_RATING} from {GOOGLE_REVIEW_COUNT} Google reviews
+                  </span>
+                </div>
+                <div className="space-y-6">
+                  {tourReviews.map((review) => (
+                    <figure key={review.id} className="bg-brand-bg rounded-2xl p-6 border border-brand-dark/5">
+                      <div className="flex items-center gap-1 mb-3" aria-label={`${review.rating} out of 5`}>
+                        {Array.from({ length: review.rating }).map((_, i) => (
+                          <Star key={i} size={14} className="text-brand-gold fill-brand-gold" aria-hidden="true" />
+                        ))}
+                      </div>
+                      <blockquote className="text-gray-700 leading-relaxed mb-4">{review.text}</blockquote>
+                      <figcaption className="text-sm font-bold text-brand-dark">
+                        {review.author}
+                        {review.source && (
+                          <span className="font-normal text-gray-400"> · {review.source}</span>
+                        )}
+                      </figcaption>
+                    </figure>
+                  ))}
+                </div>
+                <Link
+                  to="/reviews"
+                  className="inline-flex items-center gap-2 mt-8 font-bold text-brand-primary hover:text-brand-dark transition-colors"
+                >
+                  Read all reviews <ArrowRight size={16} aria-hidden="true" />
+                </Link>
               </section>
             )}
 

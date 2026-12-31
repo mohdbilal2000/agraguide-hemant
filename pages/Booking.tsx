@@ -43,9 +43,16 @@ const Booking: React.FC = () => {
     tourId: TOURS[0]?.id ?? '',
     name: '',
     email: '',
+    /** Optional, but it is the difference between replying and waiting to be
+     *  replied to. An email from an unknown Indian business to a traveller
+     *  abroad is easy to miss; a WhatsApp number can be answered in minutes. */
+    phone: '',
     date: '',
     guests: 2,
     notes: '',
+    /** With roughly one booking in eight months, knowing which channel
+     *  produced the next one is worth more than any other field here. */
+    heardFrom: '',
   });
 
   const set = (k: keyof typeof form, v: string | number) => {
@@ -69,9 +76,11 @@ const Booking: React.FC = () => {
       `Tour: ${selectedTour?.title ?? '—'}`,
       `Name: ${form.name}`,
       form.email ? `Email: ${form.email}` : '',
+      form.phone ? `Phone / WhatsApp: ${form.phone}` : '',
       `Travel date: ${form.date || 'flexible'}`,
       `Guests: ${form.guests}`,
       estimate != null ? `Estimate: $${estimate} (${form.guests} × $${unitPrice})` : '',
+      form.heardFrom ? `Found us via: ${form.heardFrom}` : '',
       form.notes ? `\nNotes: ${form.notes}` : '',
     ].filter(Boolean);
     return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`;
@@ -106,7 +115,9 @@ const Booking: React.FC = () => {
             email: form.email,
             message:
               `Tour: ${selectedTour?.title}\nDate: ${form.date}\nGuests: ${form.guests}\n` +
-              `Estimate: ${estimate != null ? `$${estimate}` : 'on request'}\nNotes: ${form.notes}`,
+              `Phone / WhatsApp: ${form.phone || 'not given'}\n` +
+              `Estimate: ${estimate != null ? `$${estimate}` : 'on request'}\n` +
+              `Found us via: ${form.heardFrom || 'not given'}\nNotes: ${form.notes}`,
           }),
         });
         delivered = res.ok;
@@ -274,6 +285,24 @@ const Booking: React.FC = () => {
                       placeholder="you@example.com"
                     />
                   </div>
+                  <div className="col-span-1 md:col-span-2">
+                    <label htmlFor="phone" className="text-sm font-bold mb-2 block">
+                      Phone or WhatsApp <span className="font-normal text-gray-400">(optional, with country code)</span>
+                    </label>
+                    <input
+                      id="phone"
+                      name="phone"
+                      type="tel"
+                      autoComplete="tel"
+                      value={form.phone}
+                      onChange={(e) => set('phone', e.target.value)}
+                      className="w-full p-4 rounded-xl border border-gray-200 focus:border-brand-primary outline-none"
+                      placeholder="+44 7700 900000"
+                    />
+                    <p className="text-xs text-gray-400 mt-2">
+                      We reply faster on WhatsApp than by email, and we will not use it for anything else.
+                    </p>
+                  </div>
                 </div>
               )}
 
@@ -311,6 +340,28 @@ const Booking: React.FC = () => {
                     </div>
                   </div>
                   <div className="col-span-1 md:col-span-2">
+                    <label htmlFor="heardFrom" className="text-sm font-bold mb-2 block">
+                      How did you find us? <span className="font-normal text-gray-400">(optional)</span>
+                    </label>
+                    <select
+                      id="heardFrom"
+                      name="heardFrom"
+                      value={form.heardFrom}
+                      onChange={(e) => set('heardFrom', e.target.value)}
+                      className="w-full p-4 rounded-xl border border-gray-200 focus:border-brand-primary outline-none bg-white"
+                    >
+                      <option value="">Prefer not to say</option>
+                      <option value="Google search">Google search</option>
+                      <option value="Google Maps">Google Maps</option>
+                      <option value="Viator">Viator</option>
+                      <option value="Tripadvisor">Tripadvisor</option>
+                      <option value="Instagram">Instagram</option>
+                      <option value="Recommended by someone">Someone recommended you</option>
+                      <option value="Hotel or travel agent">My hotel or travel agent</option>
+                      <option value="Other">Somewhere else</option>
+                    </select>
+                  </div>
+                  <div className="col-span-1 md:col-span-2">
                     <label htmlFor="notes" className="text-sm font-bold mb-2 block">Anything we should know? <span className="font-normal text-gray-400">(optional)</span></label>
                     <textarea
                       id="notes"
@@ -333,6 +384,7 @@ const Booking: React.FC = () => {
                       ['Name', form.name],
                       ['Travel date', form.date],
                       ['Guests', String(form.guests)],
+                      ...(form.phone ? [['Phone / WhatsApp', form.phone]] : []),
                     ].map(([k, v]) => (
                       <div key={k} className="flex justify-between border-b border-brand-dark/5 pb-2 last:border-0">
                         <span className="text-gray-400 font-bold uppercase text-[10px] tracking-widest">{k}</span>
